@@ -27,6 +27,20 @@
  ],
  "pl_ok": true,
  "eu": {
+  "BE": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Limburg",
+    "Liège",
+    "Luxembourg",
+    "Namur"
+   ],
+   "zjawiska": [
+    "Yellow warning for ice snow"
+   ],
+   "do": "2026-11-29T11:00:00+00:00"
+  },
   "BG": {
    "stopien": 2,
    "obszary": 28,
@@ -57,6 +71,57 @@
     "Moderate Snow Related Impact"
    ],
    "do": "2026-11-28T19:59:59+00:00"
+  },
+  "DK": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Midt- og Vestjylland",
+    "Syd- og Sønderjylland",
+    "Østjylland"
+   ],
+   "zjawiska": [
+    "Moderate Snow/ice"
+   ],
+   "do": "2026-11-29T18:00:00+00:00"
+  },
+  "FR": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Aisne",
+    "Ardennes",
+    "Nord"
+   ],
+   "zjawiska": [
+    "Moderate snow-ice warning"
+   ],
+   "do": "2026-11-29T23:00:00+00:00"
+  },
+  "GR": {
+   "stopien": 2,
+   "obszary": 4,
+   "przyklady": [
+    "Central Makedonia",
+    "East Makedonia",
+    "East Peloponnisos",
+    "West Makedonia"
+   ],
+   "zjawiska": [
+    "Severe Snow-ice warning"
+   ],
+   "do": "2026-11-29T22:00:00+00:00"
+  },
+  "HU": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Northern Hungary"
+   ],
+   "zjawiska": [
+    "yellow snow-ice warning"
+   ],
+   "do": "2026-11-28T22:59:59+00:00"
   },
   "IS": {
    "stopien": 1,
@@ -98,10 +163,11 @@
   },
   "NO": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 5,
    "przyklady": [
     "Holmestrand, Drammen, Lier, Asker, Bærum and parts of Oslo",
     "Mountain areas in South-Norway",
+    "Parts of Finnmark",
     "Parts of Nordland og Troms",
     "Parts of Vestland and Rogaland"
    ],
@@ -130,14 +196,14 @@
   },
   "RS": {
    "stopien": 2,
-   "obszary": 7,
+   "obszary": 9,
    "przyklady": [
+    "Belgrade",
     "Eastern Serbia",
     "Kosovo i Metohija",
     "Pomoravlje",
     "Southeastern Serbia",
-    "Southwestern Serbia",
-    "Sumadija"
+    "Southwestern Serbia"
    ],
    "zjawiska": [
     "Snow and Ice orange",
@@ -164,5 +230,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-11-28T11:37:31+00:00"
+ "aktualizacja": "2026-11-28T19:08:04+00:00"
 }
