@@ -37,9 +37,10 @@
     "Namur"
    ],
    "zjawiska": [
-    "Yellow warning for ice snow"
+    "Yellow warning for ice snow",
+    "Green warning for ice snow"
    ],
-   "do": "2026-11-29T11:00:00+00:00"
+   "do": "2026-11-29T13:00:00+00:00"
   },
   "BG": {
    "stopien": 2,
@@ -58,19 +59,6 @@
     "Strong wind, ice day!"
    ],
    "do": "2026-11-29T22:00:00+00:00"
-  },
-  "CZ": {
-   "stopien": 1,
-   "obszary": 3,
-   "przyklady": [
-    "Moravskoslezský kraj (Bílovec, Bruntál, Český Těšín, Frýdek-Místek, Havířov, Kopřivnice, Nový Jičín, Odry, Ostrava, Rýmařov, Vítkov)",
-    "Olomoucký kraj (Hranice, Lipník nad Bečvou, Olomouc, Prostějov, Šternberk, Šumperk)",
-    "Olomoucký kraj (Jeseník)"
-   ],
-   "zjawiska": [
-    "Moderate Snow Related Impact"
-   ],
-   "do": "2026-11-28T19:59:59+00:00"
   },
   "DK": {
    "stopien": 1,
@@ -112,17 +100,6 @@
    ],
    "do": "2026-11-29T22:00:00+00:00"
   },
-  "HU": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Northern Hungary"
-   ],
-   "zjawiska": [
-    "yellow snow-ice warning"
-   ],
-   "do": "2026-11-28T22:59:59+00:00"
-  },
   "IS": {
    "stopien": 1,
    "obszary": 1,
@@ -133,17 +110,6 @@
     "Weather Warning: Snow Storm"
    ],
    "do": "2026-11-29T02:00:00+00:00"
-  },
-  "ME": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Continental and Mountains"
-   ],
-   "zjawiska": [
-    "Snow or Ice"
-   ],
-   "do": "2026-11-28T22:59:00+00:00"
   },
   "MK": {
    "stopien": 1,
@@ -195,32 +161,31 @@
    "do": "2026-11-29T06:00:00+00:00"
   },
   "RS": {
-   "stopien": 2,
-   "obszary": 9,
+   "stopien": 1,
+   "obszary": 11,
    "przyklady": [
+    "Backa",
+    "Banat",
     "Belgrade",
     "Eastern Serbia",
     "Kosovo i Metohija",
-    "Pomoravlje",
-    "Southeastern Serbia",
-    "Southwestern Serbia"
+    "Pomoravlje"
    ],
    "zjawiska": [
-    "Snow and Ice orange",
     "Snow and Ice yellow"
    ],
-   "do": "2026-11-29T22:59:59+00:00"
+   "do": "2026-11-30T22:59:59+00:00"
   },
   "SK": {
    "stopien": 1,
-   "obszary": 38,
+   "obszary": 19,
    "przyklady": [
-    "Banská Bystrica",
     "Bardejov",
     "Brezno",
-    "Bytča",
-    "Dolný Kubín",
-    "Gelnica"
+    "Gelnica",
+    "Humenné",
+    "Kežmarok",
+    "Košice"
    ],
    "zjawiska": [
     "Moderate snowdrift warning"
@@ -230,5 +195,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-11-28T19:08:04+00:00"
+ "aktualizacja": "2026-11-29T00:48:27+00:00"
 }
