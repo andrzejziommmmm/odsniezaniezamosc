@@ -21,20 +21,19 @@
    "do": "2026-11-30T09:00:00+00:00"
   },
   "BG": {
-   "stopien": 2,
-   "obszary": 28,
+   "stopien": 1,
+   "obszary": 27,
    "przyklady": [
     "Blagoevgrad",
-    "Burgas",
     "Dobrich",
     "Gabrovo",
     "Haskovo",
-    "Kardzhali"
+    "Kardzhali",
+    "Kyustendil"
    ],
    "zjawiska": [
-    "Snowfall, ice day!",
-    "Snowfall and strong wind!",
-    "Strong wind, ice day!"
+    "Strong wind, ice day!",
+    "Ice day!"
    ],
    "do": "2026-11-30T22:00:00+00:00"
   },
@@ -51,19 +50,6 @@
    ],
    "do": "2026-11-30T08:59:59+00:00"
   },
-  "DK": {
-   "stopien": 1,
-   "obszary": 3,
-   "przyklady": [
-    "Midt- og Vestjylland",
-    "Syd- og Sønderjylland",
-    "Østjylland"
-   ],
-   "zjawiska": [
-    "Moderate Snow/ice"
-   ],
-   "do": "2026-11-29T20:00:00+00:00"
-  },
   "FR": {
    "stopien": 1,
    "obszary": 1,
@@ -77,14 +63,14 @@
   },
   "DE": {
    "stopien": 1,
-   "obszary": 190,
+   "obszary": 156,
    "przyklady": [
     "Alb-Donau-Kreis und Stadt Ulm",
     "Burgenlandkreis",
-    "Donnersbergkreis",
     "Eifelkreis Bitburg-Prüm",
-    "Ennepe-Ruhr-Kreis",
-    "Hochsauerlandkreis"
+    "Hansestadt Lübeck",
+    "Hohenlohekreis",
+    "Ilm-Kreis"
    ],
    "zjawiska": [
     "significant icy surfaces"
@@ -92,35 +78,30 @@
    "do": "2026-11-30T09:00:00+00:00"
   },
   "GR": {
-   "stopien": 2,
-   "obszary": 6,
+   "stopien": 1,
+   "obszary": 4,
    "przyklady": [
-    "Central Makedonia",
-    "East Makedonia",
     "East Peloponnisos",
     "Thessalia",
     "West Makedonia",
     "West Sterea"
    ],
    "zjawiska": [
-    "Severe Snow-ice warning",
     "Moderate Snow-ice warning"
    ],
    "do": "2026-11-30T22:00:00+00:00"
   },
   "NO": {
    "stopien": 1,
-   "obszary": 5,
+   "obszary": 4,
    "przyklady": [
-    "Areas around the Oslofjord",
     "Inland areas of Trøndelag",
     "Inland areas of Trøndelag and Helgeland",
     "Mountains in southern Norway",
     "Parts of Oestlandet"
    ],
    "zjawiska": [
-    "Ice",
-    "Snow"
+    "Ice"
    ],
    "do": "2026-12-01T09:00:00+00:00"
   },
@@ -138,7 +119,7 @@
    "zjawiska": [
     "Snow and Ice yellow"
    ],
-   "do": "2026-11-30T22:59:59+00:00"
+   "do": "2026-12-01T22:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
@@ -154,5 +135,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-11-29T17:42:30+00:00"
+ "aktualizacja": "2026-11-29T23:59:58+00:00"
 }
