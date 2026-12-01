@@ -6,61 +6,43 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "BG": {
-   "stopien": 1,
-   "obszary": 27,
-   "przyklady": [
-    "Blagoevgrad",
-    "Dobrich",
-    "Gabrovo",
-    "Haskovo",
-    "Kardzhali",
-    "Kyustendil"
-   ],
-   "zjawiska": [
-    "Strong wind, ice day!",
-    "Ice day!"
-   ],
-   "do": "2026-11-30T22:00:00+00:00"
-  },
   "EE": {
    "stopien": 1,
-   "obszary": 10,
+   "obszary": 13,
    "przyklady": [
-    "Harju county",
+    "Anija municipality",
     "Ida-Viru county",
     "Järva county",
     "Jõgeva county",
-    "Lääne-Viru county",
-    "Põlva county"
+    "Kose municipality",
+    "Kuusalu municipality"
    ],
    "zjawiska": [
     "Glazed ice Level 1"
    ],
    "do": "2026-12-01T23:00:00+00:00"
   },
-  "GR": {
+  "LV": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 30,
    "przyklady": [
-    "East Peloponnisos",
-    "East Sterea &amp; Evvoia",
-    "Thessalia",
-    "West Makedonia"
+    "Adazi municipality",
+    "Aizkraukle municipality",
+    "Aluksne municipality",
+    "Augsdaugava municipality",
+    "Balvi municipality",
+    "Bauska municipality"
    ],
    "zjawiska": [
-    "Moderate Snow-ice warning"
+    "Yellow Snow-Ice Warning"
    ],
-   "do": "2026-11-30T22:00:00+00:00"
+   "do": "2026-12-02T09:00:00+00:00"
   },
   "NO": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 1,
    "przyklady": [
-    "Inland areas of Trøndelag",
-    "Inland areas of Trøndelag and Helgeland",
-    "Inland of Nordland and Troms",
-    "Mountains in southern Norway"
+    "Inland of Nordland and Troms"
    ],
    "zjawiska": [
     "Ice"
@@ -81,24 +63,21 @@
    "zjawiska": [
     "Snow and Ice yellow"
    ],
-   "do": "2026-12-01T22:59:59+00:00"
+   "do": "2026-12-02T22:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 1,
    "przyklady": [
-    "Northern Dalafjällen and southwesternmost Norrlandfjällen",
-    "Northwesternmost Svealand and parts of southern Norrland",
     "The coastal region of Västerbotten and Norrbotten"
    ],
    "zjawiska": [
-    "Black ice",
-    "Wind and snow in the alpine region"
+    "Black ice"
    ],
    "do": "2026-12-01T16:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-11-30T21:16:45+00:00"
+ "aktualizacja": "2026-12-01T10:09:46+00:00"
 }
