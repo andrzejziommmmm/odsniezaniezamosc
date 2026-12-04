@@ -306,11 +306,10 @@
   },
   "NO": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 2,
    "przyklady": [
     "Innlandet east of Mjosa",
-    "Mountains in southern Norway",
-    "Parts of Finnmark"
+    "Mountains in southern Norway"
    ],
    "zjawiska": [
     "Ice"
@@ -348,10 +347,10 @@
     "Snow and Ice orange",
     "Snow and Ice yellow"
    ],
-   "do": "2026-12-05T22:59:59+00:00"
+   "do": "2026-12-06T22:59:59+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-04T16:22:57+00:00"
+ "aktualizacja": "2026-12-04T23:29:47+00:00"
 }
