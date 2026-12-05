@@ -5,6 +5,32 @@
  },
  "pl": [
   {
+   "id": "Sk20261205142237484",
+   "zjawisko": "Opady marznące",
+   "stopien": 1,
+   "prawd": "90",
+   "od": "2026-12-05T15:30:00+01:00",
+   "do": "2026-12-06T08:00:00+01:00",
+   "tresc": "Miejscami występują i nadal są prognozowane słabe opady marznącej mżawki, lokalnie powodujące gołoledź.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0801",
+    "0802",
+    "0803",
+    "0805",
+    "0807",
+    "0808",
+    "0811",
+    "0861",
+    "3206",
+    "3210",
+    "3211",
+    "3212",
+    "3262"
+   ]
+  },
+  {
    "id": "Sk20261205103906998",
    "zjawisko": "Opady marznące",
    "stopien": 1,
@@ -269,6 +295,20 @@
  ],
  "pl_ok": true,
  "eu": {
+  "BE": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Limburg",
+    "Liège",
+    "Luxembourg",
+    "Namur"
+   ],
+   "zjawiska": [
+    "Yellow warning for ice snow"
+   ],
+   "do": "2026-12-06T10:00:00+00:00"
+  },
   "BG": {
    "stopien": 1,
    "obszary": 27,
@@ -304,10 +344,9 @@
   },
   "NO": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 1,
    "przyklady": [
-    "Innlandet east of Mjosa",
-    "Mountains in southern Norway"
+    "Innlandet east of Mjosa"
    ],
    "zjawiska": [
     "Ice"
@@ -316,7 +355,7 @@
   },
   "PL": {
    "stopien": 1,
-   "obszary": 249,
+   "obszary": 262,
    "przyklady": [
     "Kujawsko-pomorskie Province Aleksandrowski County",
     "Kujawsko-pomorskie Province Brodnicki County",
@@ -343,13 +382,29 @@
    ],
    "zjawiska": [
     "Snow and Ice red",
-    "Snow and Ice orange",
-    "Snow and Ice yellow"
+    "Snow and Ice orange"
    ],
    "do": "2026-12-06T22:59:59+00:00"
+  },
+  "SE": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Large parts of the Jämtland Mountains.",
+    "The mountainous regions of Västerbotten and Norrbotten counties"
+   ],
+   "zjawiska": [
+    "Wind and snow in the alpine region"
+   ],
+   "do": "2026-12-07T22:00:00+00:00"
   }
  },
  "eu_ok": true,
- "eu_bledy": [],
- "aktualizacja": "2026-12-05T14:13:26+00:00"
+ "eu_bledy": [
+  "SK",
+  "SI",
+  "ES",
+  "CH"
+ ],
+ "aktualizacja": "2026-12-05T22:00:43+00:00"
 }
