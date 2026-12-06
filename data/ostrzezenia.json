@@ -5,6 +5,40 @@
  },
  "pl": [
   {
+   "id": "Sk20261206132847629",
+   "zjawisko": "Opady marznące",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-06T14:28:00+01:00",
+   "do": "2026-12-07T15:00:00+01:00",
+   "tresc": "Obserwuje się i okresami nadal prognozuje słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
+   "komentarz": "Aktualizacja ważności ostrzeżenia - zjawisko wystąpi wcześniej.   \r\nOstrzeżenie może być kontynuowane.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "1013",
+    "1015",
+    "1063",
+    "1405",
+    "1406",
+    "1408",
+    "1410",
+    "1412",
+    "1414",
+    "1417",
+    "1418",
+    "1421",
+    "1426",
+    "1428",
+    "1429",
+    "1432",
+    "1433",
+    "1434",
+    "1438",
+    "1464",
+    "1465"
+   ]
+  },
+  {
    "id": "Sk20261206085213510",
    "zjawisko": "Opady marznące",
    "stopien": 1,
@@ -278,10 +312,8 @@
     "0861",
     "1402",
     "1404",
-    "1408",
     "1411",
     "1413",
-    "1414",
     "1415",
     "1416",
     "1419",
@@ -355,30 +387,11 @@
     "1006",
     "1008",
     "1011",
-    "1013",
     "1014",
-    "1015",
     "1019",
     "1020",
     "1021",
     "1061",
-    "1063",
-    "1405",
-    "1406",
-    "1410",
-    "1412",
-    "1417",
-    "1418",
-    "1421",
-    "1426",
-    "1428",
-    "1429",
-    "1432",
-    "1433",
-    "1434",
-    "1438",
-    "1464",
-    "1465",
     "2003",
     "2005",
     "2010",
@@ -483,7 +496,7 @@
    "zjawiska": [
     "Yellow snow/ice warning"
    ],
-   "do": "2026-12-06T22:59:59+00:00"
+   "do": "2026-12-07T08:59:59+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -544,5 +557,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-06T12:33:11+00:00"
+ "aktualizacja": "2026-12-06T20:53:34+00:00"
 }
