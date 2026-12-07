@@ -465,23 +465,6 @@
  ],
  "pl_ok": true,
  "eu": {
-  "BG": {
-   "stopien": 1,
-   "obszary": 27,
-   "przyklady": [
-    "Burgas",
-    "Dobrich",
-    "Gabrovo",
-    "Haskovo",
-    "Kardzhali",
-    "Kyustendil"
-   ],
-   "zjawiska": [
-    "Strong wind, ice day!",
-    "Ice day!"
-   ],
-   "do": "2026-12-06T22:00:00+00:00"
-  },
   "HR": {
    "stopien": 1,
    "obszary": 16,
@@ -540,7 +523,7 @@
     "Snow and Ice orange",
     "Snow and Ice yellow"
    ],
-   "do": "2026-12-07T22:59:59+00:00"
+   "do": "2026-12-08T22:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
@@ -557,5 +540,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-06T20:53:34+00:00"
+ "aktualizacja": "2026-12-07T02:27:54+00:00"
 }
