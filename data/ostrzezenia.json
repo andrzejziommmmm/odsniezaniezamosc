@@ -5,6 +5,38 @@
  },
  "pl": [
   {
+   "id": "Sk20261208114112422",
+   "zjawisko": "Oblodzenie",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-08T18:00:00+01:00",
+   "do": "2026-12-09T06:00:00+01:00",
+   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna od -6°C do -2°C, a przy gruncie od -8°C do -3°C.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0202",
+    "0205",
+    "0206",
+    "0207",
+    "0208",
+    "0210",
+    "0212",
+    "0217",
+    "0219",
+    "0221",
+    "0224",
+    "0226",
+    "0261",
+    "0265",
+    "1602",
+    "1603",
+    "1605",
+    "1607",
+    "1610"
+   ]
+  },
+  {
    "id": "Sk20261208114116578",
    "zjawisko": "Oblodzenie",
    "stopien": 1,
@@ -154,35 +186,171 @@
    ]
   },
   {
-   "id": "Sk20261208114112422",
+   "id": "Sk20261208164452055",
    "zjawisko": "Oblodzenie",
    "stopien": 1,
    "prawd": "80",
    "od": "2026-12-08T18:00:00+01:00",
    "do": "2026-12-09T06:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna od -6°C do -2°C, a przy gruncie od -8°C do -3°C.",
+   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna od -3°C do -1°C, a przy gruncie od -4°C do -2°C.",
    "komentarz": "Brak.",
    "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
    "teryt": [
+    "1402",
+    "1405",
+    "1408",
+    "1411",
+    "1413",
+    "1414",
+    "1415",
+    "1420",
+    "1421",
+    "1422",
+    "1424",
+    "1432",
+    "1437",
+    "1438",
+    "1461",
+    "2001",
+    "2004",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2011",
+    "2012",
+    "2062",
+    "2063",
+    "2801",
+    "2802",
+    "2803",
+    "2805",
+    "2806",
+    "2808",
+    "2809",
+    "2810",
+    "2811",
+    "2813",
+    "2814",
+    "2815",
+    "2816",
+    "2817",
+    "2818",
+    "2819",
+    "2862"
+   ]
+  },
+  {
+   "id": "Po20261208194040210",
+   "zjawisko": "Opady marznące",
+   "stopien": 1,
+   "prawd": "70",
+   "od": "2026-12-09T04:00:00+01:00",
+   "do": "2026-12-09T11:00:00+01:00",
+   "tresc": "Prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0201",
     "0202",
+    "0203",
+    "0204",
     "0205",
-    "0206",
     "0207",
     "0208",
+    "0209",
+    "0211",
+    "0213",
+    "0214",
+    "0215",
+    "0216",
+    "0217",
+    "0218",
+    "0219",
+    "0220",
+    "0221",
+    "0222",
+    "0223",
+    "0224",
+    "0225",
+    "0226",
+    "0262",
+    "0264",
+    "0265",
+    "0801",
+    "0802",
+    "0803",
+    "0804",
+    "0805",
+    "0806",
+    "0807",
+    "0808",
+    "0809",
+    "0810",
+    "0811",
+    "0812",
+    "0861",
+    "0862",
+    "3001",
+    "3002",
+    "3004",
+    "3005",
+    "3006",
+    "3011",
+    "3012",
+    "3013",
+    "3014",
+    "3015",
+    "3016",
+    "3019",
+    "3021",
+    "3022",
+    "3024",
+    "3025",
+    "3026",
+    "3028",
+    "3029",
+    "3031",
+    "3063",
+    "3064",
+    "3201",
+    "3202",
+    "3203",
+    "3204",
+    "3205",
+    "3206",
+    "3207",
+    "3208",
+    "3209",
+    "3210",
+    "3211",
+    "3212",
+    "3213",
+    "3214",
+    "3215",
+    "3216",
+    "3217",
+    "3218",
+    "3261",
+    "3262",
+    "3263"
+   ]
+  },
+  {
+   "id": "Sk20261208160506103",
+   "zjawisko": "Intensywne opady śniegu",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-09T10:00:00+01:00",
+   "do": "2026-12-10T06:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu, okresami o natężeniu umiarkowanym, powodujące miejscami przyrost pokrywy śnieżnej o około 15 cm.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0206",
     "0210",
     "0212",
-    "0217",
-    "0219",
-    "0221",
-    "0224",
-    "0226",
-    "0261",
-    "0265",
-    "1602",
-    "1603",
-    "1605",
-    "1607",
-    "1610"
+    "0261"
    ]
   }
  ],
@@ -190,31 +358,19 @@
  "eu": {
   "AT": {
    "stopien": 1,
-   "obszary": 87,
+   "obszary": 36,
    "przyklady": [
     "Amstetten",
     "Baden",
     "Bludenz",
-    "Braunau am Inn",
     "Bregenz",
-    "Bruck an der Leitha"
+    "Bruck-Mürzzuschlag",
+    "Dornbirn"
    ],
    "zjawiska": [
     "Snow-Icewarning"
    ],
    "do": "2026-12-10T09:00:00+00:00"
-  },
-  "BE": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Luxembourg"
-   ],
-   "zjawiska": [
-    "Yellow warning for ice snow",
-    "Green warning for ice snow"
-   ],
-   "do": "2026-12-09T10:00:00+00:00"
   },
   "HR": {
    "stopien": 1,
@@ -248,25 +404,43 @@
    ],
    "do": "2026-12-09T20:59:59+00:00"
   },
-  "FR": {
+  "EE": {
    "stopien": 1,
-   "obszary": 18,
+   "obszary": 15,
    "przyklady": [
-    "Aisne",
+    "Harju county",
+    "Hiiu county",
+    "Ida-Viru county",
+    "Järva county",
+    "Jõgeva county",
+    "Lääne county"
+   ],
+   "zjawiska": [
+    "Snowstorm Level 1",
+    "Snow Level 1"
+   ],
+   "do": "2026-12-11T15:00:00+00:00"
+  },
+  "FR": {
+   "stopien": 2,
+   "obszary": 27,
+   "przyklady": [
+    "Ain",
+    "Allier",
     "Ardennes",
     "Aube",
     "Bas-Rhin",
-    "Côte-d'Or",
-    "Doubs"
+    "Corrèze"
    ],
    "zjawiska": [
+    "Severe snow-ice warning",
     "Moderate snow-ice warning"
    ],
    "do": "2026-12-09T23:00:00+00:00"
   },
   "DE": {
    "stopien": 2,
-   "obszary": 141,
+   "obszary": 125,
    "przyklady": [
     "Donnersbergkreis",
     "Eifelkreis Bitburg-Prüm",
@@ -277,9 +451,10 @@
    ],
    "zjawiska": [
     "black ice",
+    "snowfall",
     "significant icy surfaces"
    ],
-   "do": "2026-12-09T13:00:00+00:00"
+   "do": "2026-12-09T14:00:00+00:00"
   },
   "LV": {
    "stopien": 1,
@@ -297,6 +472,20 @@
    ],
    "do": "2026-12-09T05:00:00+00:00"
   },
+  "LT": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Klaipėda county",
+    "Tauragė county",
+    "Telšiai county",
+    "Šiauliai county"
+   ],
+   "zjawiska": [
+    "Dangerous blizzard"
+   ],
+   "do": "2026-12-10T17:59:59+00:00"
+  },
   "NO": {
    "stopien": 1,
    "obszary": 2,
@@ -312,22 +501,22 @@
   },
   "PL": {
    "stopien": 1,
-   "obszary": 155,
+   "obszary": 270,
    "przyklady": [
+    "Dolnośląskie Province Bolesławiecki County",
     "Dolnośląskie Province Dzierżoniowski County",
+    "Dolnośląskie Province Górowski County",
+    "Dolnośląskie Province Głogowski County",
     "Dolnośląskie Province Jaworski County",
-    "Dolnośląskie Province Jelenia Góra County",
-    "Dolnośląskie Province Kamiennogórski County",
-    "Dolnośląskie Province Karkonoski County",
-    "Dolnośląskie Province Kłodzki County"
+    "Dolnośląskie Province Jelenia Góra County"
    ],
    "zjawiska": [
     "Yellow snow-ice warning"
    ],
-   "do": "2026-12-09T05:00:00+00:00"
+   "do": "2026-12-10T05:00:00+00:00"
   },
   "RS": {
-   "stopien": 2,
+   "stopien": 1,
    "obszary": 11,
    "przyklady": [
     "Backa",
@@ -338,26 +527,9 @@
     "Pomoravlje"
    ],
    "zjawiska": [
-    "Snow and Ice orange",
     "Snow and Ice yellow"
    ],
-   "do": "2026-12-09T22:59:59+00:00"
-  },
-  "SK": {
-   "stopien": 1,
-   "obszary": 20,
-   "przyklady": [
-    "Banská Bystrica",
-    "Brezno",
-    "Bytča",
-    "Dolný Kubín",
-    "Kežmarok",
-    "Kysucké Nové Mesto"
-   ],
-   "zjawiska": [
-    "Moderate snowdrift warning"
-   ],
-   "do": "2026-12-08T20:00:00+00:00"
+   "do": "2026-12-10T22:59:59+00:00"
   },
   "SI": {
    "stopien": 1,
@@ -370,9 +542,20 @@
    ],
    "do": "2026-12-10T05:59:00+00:00"
   },
+  "SE": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Stockholm County"
+   ],
+   "zjawiska": [
+    "Snow"
+   ],
+   "do": "2026-12-10T15:00:00+00:00"
+  },
   "CH": {
    "stopien": 2,
-   "obszary": 67,
+   "obszary": 61,
    "przyklady": [
     "Adelboden-Kandersteg",
     "Aigle - Leysin",
@@ -389,10 +572,9 @@
   },
   "UA": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 1,
    "przyklady": [
-    "Autonomous Republic of Crimea, Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Donetsk oblast, Ivano-Frankivsk oblast, Kherson oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv oblast and city, Luhansk oblast, Lviv oblast, Mykolaiv oblast, Odessa oblast, Rivne oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-    "Chernivtsi oblast, Ivano-Frankivsk oblast, Khmelnytskyi oblast, Lviv oblast, Rivne oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast"
+    "Autonomous Republic of Crimea, Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Donetsk oblast, Ivano-Frankivsk oblast, Kherson oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv oblast and city, Luhansk oblast, Lviv oblast, Mykolaiv oblast, Odessa oblast, Rivne oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast"
    ],
    "zjawiska": [
     "Blizzard warning"
@@ -402,7 +584,8 @@
  },
  "eu_ok": true,
  "eu_bledy": [
-  "NL"
+  "AD",
+  "BE"
  ],
- "aktualizacja": "2026-12-08T13:06:38+00:00"
+ "aktualizacja": "2026-12-09T00:03:04+00:00"
 }
