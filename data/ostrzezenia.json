@@ -5,157 +5,14 @@
  },
  "pl": [
   {
-   "id": "Sk20261212103742513",
-   "zjawisko": "Oblodzenie",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-12T17:00:00+01:00",
-   "do": "2026-12-13T10:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -6°C.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "0201",
-    "0203",
-    "0204",
-    "0209",
-    "0211",
-    "0213",
-    "0214",
-    "0215",
-    "0216",
-    "0218",
-    "0220",
-    "0222",
-    "0223",
-    "0225",
-    "0262",
-    "0264",
-    "0801",
-    "0802",
-    "0803",
-    "0804",
-    "0805",
-    "0807",
-    "0808",
-    "0809",
-    "0810",
-    "0811",
-    "0812",
-    "0861",
-    "0862",
-    "1601",
-    "1602",
-    "1603",
-    "1605",
-    "1606",
-    "1609",
-    "1611",
-    "1661",
-    "3004",
-    "3005",
-    "3011",
-    "3013",
-    "3014",
-    "3015",
-    "3022",
-    "3029",
-    "3063",
-    "3206",
-    "3210",
-    "3211",
-    "3212",
-    "3262"
-   ]
-  },
-  {
-   "id": "Sk20261212130550076",
-   "zjawisko": "Oblodzenie",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-12T17:00:00+01:00",
-   "do": "2026-12-13T10:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -6°C.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "0806",
-    "1018",
-    "1604",
-    "1608",
-    "3002",
-    "3006",
-    "3007",
-    "3008",
-    "3012",
-    "3016",
-    "3017",
-    "3018",
-    "3020",
-    "3021",
-    "3024",
-    "3025",
-    "3026",
-    "3030",
-    "3061",
-    "3064",
-    "3202",
-    "3203",
-    "3204",
-    "3205",
-    "3207",
-    "3214",
-    "3217",
-    "3218",
-    "3263"
-   ]
-  },
-  {
-   "id": "Sk20261212103741196",
+   "id": "Sk20261213162755496",
    "zjawisko": "Intensywne opady śniegu",
    "stopien": 1,
    "prawd": "80",
-   "od": "2026-12-12T18:00:00+01:00",
-   "do": "2026-12-13T18:00:00+01:00",
-   "tresc": "Prognozowane są opady śniegu powodujące miejscami przyrost pokrywy śnieżnej o 15 cm do 20 cm.",
+   "od": "2026-12-13T17:27:00+01:00",
+   "do": "2026-12-14T10:00:00+01:00",
+   "tresc": "Nadal prognozuje się występowanie opadów śniegu powodujących miejscami przyrost pokrywy śnieżnej o 10 cm, lokalnie 15 cm.",
    "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "2009",
-    "2012",
-    "2063",
-    "2806",
-    "2808",
-    "2810",
-    "2813",
-    "2818",
-    "2819"
-   ]
-  },
-  {
-   "id": "Sk20261212103741937",
-   "zjawisko": "Intensywne opady śniegu",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-12T18:00:00+01:00",
-   "do": "2026-12-13T18:00:00+01:00",
-   "tresc": "Prognozowane są opady śniegu powodujące w obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 15 cm do 20 cm.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "0206",
-    "0212"
-   ]
-  },
-  {
-   "id": "Sk20261212203821046",
-   "zjawisko": "Intensywne opady śniegu",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-12T22:00:00+01:00",
-   "do": "2026-12-13T22:00:00+01:00",
-   "tresc": "Prognozowane są opady śniegu powodujące miejscami przyrost pokrywy śnieżnej o 15 cm do 20 mm.",
-   "komentarz": "Ostrzeżenie może być kontynuowane.",
    "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
    "teryt": [
     "2402",
@@ -165,73 +22,281 @@
    ]
   },
   {
-   "id": "Sk20261212213642771",
-   "zjawisko": "Oblodzenie",
+   "id": "Sk20261213163030874",
+   "zjawisko": "Intensywne opady śniegu",
    "stopien": 1,
    "prawd": "80",
-   "od": "2026-12-13T00:00:00+01:00",
-   "do": "2026-12-13T10:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu, powodujące ich oblodzenie. Temperatura minimalna około -2°C, temperatura minimalna przy gruncie około -4°C.",
+   "od": "2026-12-14T03:00:00+01:00",
+   "do": "2026-12-15T03:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu powodujące przyrost pokrywy śnieżnej do 15 cm.",
    "komentarz": "Brak.",
    "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
    "teryt": [
+    "2209",
+    "2210",
+    "2216",
+    "2802",
+    "2804",
+    "2807",
+    "2809",
+    "2814",
+    "2815",
+    "2861",
+    "2862"
+   ]
+  },
+  {
+   "id": "Sk20261213112412585",
+   "zjawisko": "Oblodzenie",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-14T03:00:00+01:00",
+   "do": "2026-12-14T10:00:00+01:00",
+   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu i deszczu ze śniegiem powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0201",
     "0202",
+    "0203",
+    "0204",
     "0205",
     "0206",
     "0207",
     "0208",
+    "0209",
     "0210",
+    "0211",
     "0212",
+    "0214",
+    "0215",
+    "0216",
     "0217",
+    "0218",
     "0219",
+    "0220",
     "0221",
+    "0222",
+    "0223",
     "0224",
+    "0225",
     "0226",
     "0261",
+    "0262",
+    "0264",
     "0265",
+    "0802",
+    "0804",
+    "0809",
+    "0810",
+    "0811",
+    "0812",
+    "0862",
+    "1601",
+    "1602",
+    "1603",
+    "1605",
+    "1606",
     "1607",
-    "1610"
+    "1609",
+    "1610",
+    "1611",
+    "1661",
+    "2401",
+    "2405",
+    "2408",
+    "2410",
+    "2411",
+    "2412",
+    "2413",
+    "2414",
+    "2415",
+    "2462",
+    "2463",
+    "2465",
+    "2466",
+    "2467",
+    "2468",
+    "2469",
+    "2470",
+    "2471",
+    "2472",
+    "2473",
+    "2474",
+    "2475",
+    "2476",
+    "2477",
+    "2478",
+    "2479"
+   ]
+  },
+  {
+   "id": "Sk20261213214500877",
+   "zjawisko": "Oblodzenie",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-14T05:00:00+01:00",
+   "do": "2026-12-14T10:00:00+01:00",
+   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "1203",
+    "1206",
+    "1209",
+    "1212",
+    "1213",
+    "1215",
+    "1218",
+    "1219",
+    "1261",
+    "2402",
+    "2403",
+    "2417",
+    "2461"
    ]
   }
  ],
  "pl_ok": true,
- "eu": {},
+ "eu": {
+  "AT": {
+   "stopien": 1,
+   "obszary": 23,
+   "przyklady": [
+    "Amstetten",
+    "Bruck-Mürzzuschlag",
+    "Deutschlandsberg",
+    "Gmunden",
+    "Graz (Stadt)",
+    "Graz-Umgebung"
+   ],
+   "zjawiska": [
+    "Snow-Icewarning"
+   ],
+   "do": "2026-12-15T07:00:00+00:00"
+  },
+  "CZ": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Královéhradecký kraj (Dobruška, Rychnov nad Kněžnou)",
+    "Královéhradecký kraj (Trutnov, Vrchlabí)",
+    "Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Železný Brod)",
+    "Pardubický kraj (Žamberk)"
+   ],
+   "zjawiska": [
+    "Moderate Snow Related Impact"
+   ],
+   "do": "2026-12-14T07:59:59+00:00"
+  },
+  "DK": {
+   "stopien": 1,
+   "obszary": 5,
+   "przyklady": [
+    "Fyn",
+    "Midt- og Vestjylland",
+    "Nordjylland",
+    "Syd- og Sønderjylland",
+    "Østjylland"
+   ],
+   "zjawiska": [
+    "Moderate Snow/ice"
+   ],
+   "do": "2026-12-14T09:00:00+00:00"
+  },
+  "DE": {
+   "stopien": 1,
+   "obszary": 12,
+   "przyklady": [
+    "Erzgebirgskreis",
+    "Kreis Bad Tölz-Wolfratshausen",
+    "Kreis Berchtesgadener Land",
+    "Kreis Garmisch-Partenkirchen",
+    "Kreis Miesbach",
+    "Kreis Mittelsachsen - Bergland"
+   ],
+   "zjawiska": [
+    "snowfall"
+   ],
+   "do": "2026-12-15T11:00:00+00:00"
+  },
+  "NO": {
+   "stopien": 1,
+   "obszary": 6,
+   "przyklady": [
+    "Møre and Romsdal",
+    "Parts of Agder",
+    "Parts of Agder and Telemark",
+    "Parts of Trøndelag",
+    "Parts of Vestlandet south of Stad",
+    "Vestlandet south of Stad"
+   ],
+   "zjawiska": [
+    "Ice",
+    "Snow"
+   ],
+   "do": "2026-12-15T09:00:00+00:00"
+  },
+  "PL": {
+   "stopien": 1,
+   "obszary": 96,
+   "przyklady": [
+    "Dolnośląskie Province Bolesławiecki County",
+    "Dolnośląskie Province Dzierżoniowski County",
+    "Dolnośląskie Province Górowski County",
+    "Dolnośląskie Province Głogowski County",
+    "Dolnośląskie Province Jaworski County",
+    "Dolnośląskie Province Jelenia Góra County"
+   ],
+   "zjawiska": [
+    "Yellow snow-ice warning"
+   ],
+   "do": "2026-12-15T02:00:00+00:00"
+  },
+  "RS": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Eastern Serbia",
+    "Kosovo i Metohija",
+    "Southeastern Serbia",
+    "Southwestern Serbia"
+   ],
+   "zjawiska": [
+    "Snow and Ice yellow"
+   ],
+   "do": "2026-12-14T22:59:59+00:00"
+  },
+  "SK": {
+   "stopien": 2,
+   "obszary": 22,
+   "przyklady": [
+    "Banská Bystrica",
+    "Brezno",
+    "Bytča",
+    "Dolný Kubín",
+    "Humenné",
+    "Ilava"
+   ],
+   "zjawiska": [
+    "Severe snow warning",
+    "Moderate snow warning"
+   ],
+   "do": "2026-12-14T05:00:00+00:00"
+  },
+  "SE": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Bay of Bothnia"
+   ],
+   "zjawiska": [
+    "Moderate ice accretion"
+   ],
+   "do": "2026-12-14T16:00:00+00:00"
+  }
+ },
  "eu_ok": true,
- "eu_bledy": [
-  "AD",
-  "AT",
-  "BA",
-  "BE",
-  "BG",
-  "HR",
-  "CY",
-  "CZ",
-  "DK",
-  "EE",
-  "FI",
-  "FR",
-  "DE",
-  "GR",
-  "HU",
-  "IS",
-  "IT",
-  "LV",
-  "LT",
-  "LU",
-  "MT",
-  "MD",
-  "ME",
-  "NL",
-  "MK",
-  "NO",
-  "PL",
-  "PT",
-  "RO",
-  "RS",
-  "SK",
-  "SI",
-  "ES",
-  "SE"
- ],
- "aktualizacja": "2026-12-13T06:26:44+00:00"
+ "eu_bledy": [],
+ "aktualizacja": "2026-12-13T22:10:42+00:00"
 }
