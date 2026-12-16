@@ -3,41 +3,9 @@
   "pl": "IMGW-PIB, danepubliczne.imgw.pl",
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
- "pl": [
-  {
-   "id": "Sk20261215094351218",
-   "zjawisko": "Opady marznące",
-   "stopien": 2,
-   "prawd": "90",
-   "od": "2026-12-15T21:00:00+01:00",
-   "do": "2026-12-16T18:00:00+01:00",
-   "tresc": "Prognozowane są opady marznącej mżawki, okresami marznącego deszczu, na południu obszaru także deszczu lodowego, powodujące gołoledź.",
-   "komentarz": "Ostrzeżenie może być kontynuowane.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "1801",
-    "1817",
-    "1821"
-   ]
-  }
- ],
+ "pl": [],
  "pl_ok": true,
  "eu": {
-  "EE": {
-   "stopien": 1,
-   "obszary": 5,
-   "przyklady": [
-    "Ida-Viru county",
-    "Jõgeva county",
-    "Põlva county",
-    "Tartu county",
-    "Võru county"
-   ],
-   "zjawiska": [
-    "Glazed ice Level 1"
-   ],
-   "do": "2026-12-16T20:00:00+00:00"
-  },
   "HU": {
    "stopien": 1,
    "obszary": 2,
@@ -48,7 +16,7 @@
    "zjawiska": [
     "yellow snow-ice warning"
    ],
-   "do": "2026-12-16T22:59:59+00:00"
+   "do": "2026-12-17T22:59:59+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -62,19 +30,6 @@
     "Ice observed"
    ],
    "do": "2026-12-18T09:00:00+00:00"
-  },
-  "PL": {
-   "stopien": 2,
-   "obszary": 3,
-   "przyklady": [
-    "Podkarpackie Province Bieszczadzki County",
-    "Podkarpackie Province Leski County",
-    "Podkarpackie Province Sanocki County"
-   ],
-   "zjawiska": [
-    "Orange snow-ice warning"
-   ],
-   "do": "2026-12-16T17:00:00+00:00"
   },
   "PT": {
    "stopien": 1,
@@ -116,5 +71,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-16T15:18:02+00:00"
+ "aktualizacja": "2026-12-16T22:45:37+00:00"
 }
