@@ -5,24 +5,6 @@
  },
  "pl": [
   {
-   "id": "Sk20261215094346767",
-   "zjawisko": "Opady marznące",
-   "stopien": 2,
-   "prawd": "90",
-   "od": "2026-12-15T18:00:00+01:00",
-   "do": "2026-12-16T15:00:00+01:00",
-   "tresc": "Prognozowane są opady marznącego deszczu lub marznącej mżawki powodujące gołoledź.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "1205",
-    "1210",
-    "1805",
-    "1807",
-    "1861"
-   ]
-  },
-  {
    "id": "Sk20261215094351218",
    "zjawisko": "Opady marznące",
    "stopien": 2,
@@ -37,64 +19,24 @@
     "1817",
     "1821"
    ]
-  },
-  {
-   "id": "Sk20261215094326127",
-   "zjawisko": "Opady marznące",
-   "stopien": 1,
-   "prawd": "90",
-   "od": "2026-12-15T21:00:00+01:00",
-   "do": "2026-12-16T06:00:00+01:00",
-   "tresc": "Prognozowane są słabe opady marznącego deszczu lub marznącej mżawki powodujące gołoledź, postępujące z zachodu na wschód regionu.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "0602",
-    "0604",
-    "0618",
-    "0620",
-    "0664",
-    "1802",
-    "1804",
-    "1808",
-    "1809",
-    "1810",
-    "1813",
-    "1814",
-    "1815",
-    "1816",
-    "1819",
-    "1862",
-    "1863",
-    "2001",
-    "2002",
-    "2005",
-    "2008",
-    "2009",
-    "2011",
-    "2012",
-    "2061",
-    "2063"
-   ]
   }
  ],
  "pl_ok": true,
  "eu": {
   "EE": {
    "stopien": 1,
-   "obszary": 15,
+   "obszary": 5,
    "przyklady": [
-    "Harju county",
-    "Hiiu county",
     "Ida-Viru county",
-    "Järva county",
     "Jõgeva county",
-    "Lääne county"
+    "Põlva county",
+    "Tartu county",
+    "Võru county"
    ],
    "zjawiska": [
     "Glazed ice Level 1"
    ],
-   "do": "2026-12-16T13:00:00+00:00"
+   "do": "2026-12-16T20:00:00+00:00"
   },
   "HU": {
    "stopien": 1,
@@ -108,47 +50,29 @@
    ],
    "do": "2026-12-16T22:59:59+00:00"
   },
-  "LV": {
-   "stopien": 1,
-   "obszary": 25,
-   "przyklady": [
-    "Adazi municipality",
-    "Aizkraukle municipality",
-    "Bauska municipality",
-    "Cesis municipality",
-    "Dobele municipality",
-    "Jekabpils municipality"
-   ],
-   "zjawiska": [
-    "Yellow Snow-Ice Warning"
-   ],
-   "do": "2026-12-16T04:00:00+00:00"
-  },
   "NO": {
    "stopien": 1,
-   "obszary": 1,
+   "obszary": 2,
    "przyklady": [
-    "Parts of Østlandet"
+    "Inner areas of Nordland",
+    "Inner areas of Nordland and Troms"
    ],
    "zjawiska": [
-    "Ice"
+    "Ice",
+    "Ice observed"
    ],
-   "do": "2026-12-16T07:00:00+00:00"
+   "do": "2026-12-18T09:00:00+00:00"
   },
   "PL": {
    "stopien": 2,
-   "obszary": 34,
+   "obszary": 3,
    "przyklady": [
-    "Lubelskie Province Biłgorajski County",
-    "Lubelskie Province Hrubieszowski County",
-    "Lubelskie Province Tomaszowski County",
-    "Lubelskie Province Zamojski County",
-    "Lubelskie Province Zamość County",
-    "Małopolskie Province Gorlicki County"
+    "Podkarpackie Province Bieszczadzki County",
+    "Podkarpackie Province Leski County",
+    "Podkarpackie Province Sanocki County"
    ],
    "zjawiska": [
-    "Orange snow-ice warning",
-    "Yellow snow-ice warning"
+    "Orange snow-ice warning"
    ],
    "do": "2026-12-16T17:00:00+00:00"
   },
@@ -180,19 +104,17 @@
   },
   "SE": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 1,
    "przyklady": [
-    "Large parts of Värmland, Dalarna and Gävleborg as well as the northernmost parts Örebro and Västmanland counties",
-    "Northern Uppsala County, large parts of Gävleborg County and southern Västernorrland County",
-    "Parts of Jämtland and Västernorrland counties, as well as the Västerbotten coast"
+    "Parts of northern Svealand and southernmost Norrland"
    ],
    "zjawiska": [
     "Black ice"
    ],
-   "do": "2026-12-16T14:00:00+00:00"
+   "do": "2026-12-17T03:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-16T03:40:14+00:00"
+ "aktualizacja": "2026-12-16T15:18:02+00:00"
 }
