@@ -6,17 +6,34 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "HU": {
+  "AT": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 7,
    "przyklady": [
-    "Northern Great Plain",
-    "Northern Hungary"
+    "Feldkirchen",
+    "Klagenfurt (Land)",
+    "Klagenfurt (Stadt)",
+    "Spittal an der Drau",
+    "Villach Land",
+    "Völkermarkt"
    ],
    "zjawiska": [
-    "yellow snow-ice warning"
+    "Snow-Icewarning"
    ],
-   "do": "2026-12-17T22:59:59+00:00"
+   "do": "2026-12-18T11:00:00+00:00"
+  },
+  "FR": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Alpes-Maritimes",
+    "Alpes-de-Haute-Provence",
+    "Hautes Alpes"
+   ],
+   "zjawiska": [
+    "Moderate snow-ice warning"
+   ],
+   "do": "2026-12-18T23:00:00+00:00"
   },
   "IT": {
    "stopien": 1,
@@ -35,26 +52,16 @@
   },
   "NO": {
    "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Inner areas of Nordland and Troms"
-   ],
-   "zjawiska": [
-    "Ice"
-   ],
-   "do": "2026-12-18T09:00:00+00:00"
-  },
-  "PT": {
-   "stopien": 1,
    "obszary": 2,
    "przyklady": [
-    "Castelo Branco",
-    "Guarda"
+    "Inner areas of Nordland and Troms",
+    "Parts of Agder, Telemark, Vestfold and Buskerud."
    ],
    "zjawiska": [
-    "Yellow Snow Warning"
+    "Snow",
+    "Ice"
    ],
-   "do": "2026-12-17T06:00:00+00:00"
+   "do": "2026-12-19T12:00:00+00:00"
   },
   "ES": {
    "stopien": 1,
@@ -71,9 +78,25 @@
     "Moderate snow warning"
    ],
    "do": "2026-12-18T13:59:59+00:00"
+  },
+  "CH": {
+   "stopien": 1,
+   "obszary": 23,
+   "przyklady": [
+    "Alta Valmaggia",
+    "Alto Moesano",
+    "Basso Moesano",
+    "Bellinzonese",
+    "Binntal",
+    "Bivio-Avers"
+   ],
+   "zjawiska": [
+    "Snowfall"
+   ],
+   "do": "2026-12-20T20:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-17T03:11:30+00:00"
+ "aktualizacja": "2026-12-17T10:28:33+00:00"
 }
