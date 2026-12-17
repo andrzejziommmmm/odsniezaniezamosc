@@ -18,16 +18,29 @@
    ],
    "do": "2026-12-17T22:59:59+00:00"
   },
+  "IT": {
+   "stopien": 1,
+   "obszary": 5,
+   "przyklady": [
+    "Friuli Venezia Giulia",
+    "Lombardia",
+    "Piemonte",
+    "Trentino Alto Adige",
+    "Veneto"
+   ],
+   "zjawiska": [
+    "Yellow Snow-ice Warning"
+   ],
+   "do": "2026-12-18T22:59:00+00:00"
+  },
   "NO": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 1,
    "przyklady": [
-    "Inner areas of Nordland",
     "Inner areas of Nordland and Troms"
    ],
    "zjawiska": [
-    "Ice",
-    "Ice observed"
+    "Ice"
    ],
    "do": "2026-12-18T09:00:00+00:00"
   },
@@ -45,31 +58,22 @@
   },
   "ES": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 9,
    "przyklady": [
     "Cordillera Cantábrica de León",
     "Cordillera Cantábrica de Palencia",
+    "Ibérica de Burgos",
+    "Ibérica de Soria",
     "Pirineo oscense",
     "Sanabria"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2026-12-17T22:59:59+00:00"
-  },
-  "SE": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Parts of northern Svealand and southernmost Norrland"
-   ],
-   "zjawiska": [
-    "Black ice"
-   ],
-   "do": "2026-12-17T03:00:00+00:00"
+   "do": "2026-12-18T13:59:59+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-16T22:45:37+00:00"
+ "aktualizacja": "2026-12-17T03:11:30+00:00"
 }
