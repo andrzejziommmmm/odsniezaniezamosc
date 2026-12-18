@@ -6,21 +6,18 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "AT": {
+  "AD": {
    "stopien": 1,
-   "obszary": 8,
+   "obszary": 3,
    "przyklady": [
-    "Feldkirchen",
-    "Klagenfurt (Land)",
-    "Klagenfurt (Stadt)",
-    "Lienz",
-    "Spittal an der Drau",
-    "Villach Land"
+    "Centre zone",
+    "North zone",
+    "South zone"
    ],
    "zjawiska": [
-    "Snow-Icewarning"
+    "Moderate snow accumulation warning 6h"
    ],
-   "do": "2026-12-18T11:00:00+00:00"
+   "do": "2026-12-19T20:00:00+00:00"
   },
   "FR": {
    "stopien": 1,
@@ -48,20 +45,20 @@
    "zjawiska": [
     "Yellow Snow-ice Warning"
    ],
-   "do": "2026-12-19T22:59:00+00:00"
+   "do": "2026-12-19T23:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
    "obszary": 2,
    "przyklady": [
     "Parts of Agder, Telemark, Vestfold and Buskerud.",
-    "Parts of Troms and Ofoten"
+    "Parts of Eastern Norway"
    ],
    "zjawiska": [
-    "Ice",
-    "Snow"
+    "Snow",
+    "Ice observed"
    ],
-   "do": "2026-12-19T12:00:00+00:00"
+   "do": "2026-12-19T06:00:00+00:00"
   },
   "PT": {
    "stopien": 1,
@@ -75,21 +72,42 @@
    ],
    "do": "2026-12-20T12:00:00+00:00"
   },
+  "SI": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Slovenia / North-West"
+   ],
+   "zjawiska": [
+    "Moderate Snow Avalanches Warning"
+   ],
+   "do": "2026-12-21T22:59:00+00:00"
+  },
   "ES": {
    "stopien": 1,
-   "obszary": 8,
+   "obszary": 5,
    "przyklady": [
     "Cordillera Cantábrica de León",
-    "Ibérica de Burgos",
-    "Ibérica de Soria",
+    "Cordillera Cantábrica de Palencia",
+    "Cordillera y Picos de Europa",
     "Pirineo oscense",
-    "Sanabria",
-    "Serranía de Cuenca"
+    "Sanabria"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
    "do": "2026-12-19T22:59:59+00:00"
+  },
+  "SE": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Central Norrland Coast"
+   ],
+   "zjawiska": [
+    "Black ice"
+   ],
+   "do": "2026-12-19T22:00:00+00:00"
   },
   "CH": {
    "stopien": 1,
@@ -110,5 +128,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-18T06:28:18+00:00"
+ "aktualizacja": "2026-12-18T13:16:46+00:00"
 }
