@@ -21,15 +21,16 @@
   },
   "FR": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 3,
    "przyklady": [
     "Alpes-Maritimes",
-    "Alpes-de-Haute-Provence"
+    "Alpes-de-Haute-Provence",
+    "Hautes Alpes"
    ],
    "zjawiska": [
     "Moderate snow-ice warning"
    ],
-   "do": "2026-12-18T23:00:00+00:00"
+   "do": "2026-12-19T23:00:00+00:00"
   },
   "IT": {
    "stopien": 1,
@@ -49,14 +50,12 @@
   },
   "NO": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 1,
    "przyklady": [
-    "Parts of Agder, Telemark, Vestfold and Buskerud.",
-    "Parts of Eastern Norway"
+    "Parts of Agder, Telemark, Vestfold and Buskerud."
    ],
    "zjawiska": [
-    "Snow",
-    "Ice observed"
+    "Snow"
    ],
    "do": "2026-12-19T06:00:00+00:00"
   },
@@ -85,12 +84,11 @@
   },
   "ES": {
    "stopien": 1,
-   "obszary": 5,
+   "obszary": 4,
    "przyklady": [
     "Cordillera Cantábrica de León",
     "Cordillera Cantábrica de Palencia",
     "Cordillera y Picos de Europa",
-    "Pirineo oscense",
     "Sanabria"
    ],
    "zjawiska": [
@@ -128,5 +126,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-18T13:16:46+00:00"
+ "aktualizacja": "2026-12-18T18:21:29+00:00"
 }
