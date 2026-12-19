@@ -21,10 +21,8 @@
   },
   "FR": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 1,
    "przyklady": [
-    "Alpes-Maritimes",
-    "Alpes-de-Haute-Provence",
     "Hautes Alpes"
    ],
    "zjawiska": [
@@ -46,7 +44,7 @@
    "zjawiska": [
     "Yellow Snow-ice Warning"
    ],
-   "do": "2026-12-19T23:59:00+00:00"
+   "do": "2026-12-20T22:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -83,18 +81,21 @@
    "do": "2026-12-21T22:59:00+00:00"
   },
   "ES": {
-   "stopien": 1,
-   "obszary": 4,
+   "stopien": 2,
+   "obszary": 13,
    "przyklady": [
+    "Cazorla y Segura",
     "Cordillera Cantábrica de León",
     "Cordillera Cantábrica de Palencia",
     "Cordillera y Picos de Europa",
-    "Sanabria"
+    "Cuenca del Genil",
+    "Ibérica de Burgos"
    ],
    "zjawiska": [
+    "Severe snow warning",
     "Moderate snow warning"
    ],
-   "do": "2026-12-19T22:59:59+00:00"
+   "do": "2026-12-20T22:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
@@ -126,5 +127,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-18T22:23:56+00:00"
+ "aktualizacja": "2026-12-19T01:38:11+00:00"
 }
