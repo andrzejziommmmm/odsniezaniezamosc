@@ -6,19 +6,6 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "AD": {
-   "stopien": 1,
-   "obszary": 3,
-   "przyklady": [
-    "Centre zone",
-    "North zone",
-    "South zone"
-   ],
-   "zjawiska": [
-    "Moderate snow accumulation warning 6h"
-   ],
-   "do": "2026-12-19T20:00:00+00:00"
-  },
   "AT": {
    "stopien": 1,
    "obszary": 8,
@@ -125,5 +112,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-19T18:17:54+00:00"
+ "aktualizacja": "2026-12-19T21:39:08+00:00"
 }
