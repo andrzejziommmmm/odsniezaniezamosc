@@ -37,8 +37,10 @@
   },
   "FR": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 5,
    "przyklady": [
+    "Ariège",
+    "Haute-Garonne",
     "Hautes Alpes",
     "Hautes-Pyrénées",
     "Pyrénées-Atlantiques"
@@ -123,5 +125,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-19T14:01:48+00:00"
+ "aktualizacja": "2026-12-19T18:17:54+00:00"
 }
