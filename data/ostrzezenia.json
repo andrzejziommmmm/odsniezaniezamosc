@@ -21,14 +21,16 @@
   },
   "FR": {
    "stopien": 1,
-   "obszary": 1,
+   "obszary": 3,
    "przyklady": [
-    "Hautes Alpes"
+    "Hautes Alpes",
+    "Hautes-Pyrénées",
+    "Pyrénées-Atlantiques"
    ],
    "zjawiska": [
     "Moderate snow-ice warning"
    ],
-   "do": "2026-12-19T23:00:00+00:00"
+   "do": "2026-12-20T23:00:00+00:00"
   },
   "IT": {
    "stopien": 1,
@@ -45,17 +47,6 @@
     "Yellow Snow-ice Warning"
    ],
    "do": "2026-12-20T22:59:00+00:00"
-  },
-  "NO": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Parts of Agder, Telemark, Vestfold and Buskerud."
-   ],
-   "zjawiska": [
-    "Snow"
-   ],
-   "do": "2026-12-19T06:00:00+00:00"
   },
   "PT": {
    "stopien": 1,
@@ -110,14 +101,13 @@
   },
   "CH": {
    "stopien": 1,
-   "obszary": 23,
+   "obszary": 5,
    "przyklady": [
-    "Alta Valmaggia",
-    "Alto Moesano",
-    "Basso Moesano",
-    "Bellinzonese",
-    "Binntal",
-    "Bivio-Avers"
+    "Bivio-Avers",
+    "Lugnez-Valsertal",
+    "Rheinwald",
+    "Urserntal",
+    "Val Medel-Sumvitg"
    ],
    "zjawiska": [
     "Snowfall"
@@ -127,5 +117,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-19T01:38:11+00:00"
+ "aktualizacja": "2026-12-19T07:46:04+00:00"
 }
