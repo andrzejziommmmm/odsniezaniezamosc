@@ -6,21 +6,6 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "AT": {
-   "stopien": 1,
-   "obszary": 5,
-   "przyklady": [
-    "Hermagor",
-    "Innsbruck (Land)",
-    "Lienz",
-    "Schwaz",
-    "Spittal an der Drau"
-   ],
-   "zjawiska": [
-    "Snow-Icewarning"
-   ],
-   "do": "2026-12-20T17:00:00+00:00"
-  },
   "IT": {
    "stopien": 1,
    "obszary": 2,
@@ -47,14 +32,14 @@
   },
   "ES": {
    "stopien": 2,
-   "obszary": 15,
+   "obszary": 10,
    "przyklady": [
-    "Cazorla y Segura",
     "Cordillera Cantábrica de León",
     "Cordillera Cantábrica de Palencia",
     "Cordillera y Picos de Europa",
-    "Cuenca del Genil",
-    "Ibérica de Burgos"
+    "Ibérica de Burgos",
+    "Ibérica de Soria",
+    "Ibérica riojana"
    ],
    "zjawiska": [
     "Severe snow warning",
@@ -76,5 +61,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-20T12:49:05+00:00"
+ "aktualizacja": "2026-12-20T17:42:41+00:00"
 }
