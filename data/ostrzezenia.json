@@ -6,26 +6,13 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "IT": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Trentino Alto Adige",
-    "Veneto"
-   ],
-   "zjawiska": [
-    "Yellow Snow-ice Warning"
-   ],
-   "do": "2026-12-20T17:59:00+00:00"
-  },
   "SI": {
-   "stopien": 2,
+   "stopien": 1,
    "obszary": 1,
    "przyklady": [
     "Slovenia / North-West"
    ],
    "zjawiska": [
-    "Severe Snow Avalanches Warning",
     "Moderate Snow Avalanches Warning"
    ],
    "do": "2026-12-21T21:59:00+00:00"
@@ -61,5 +48,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-20T17:42:41+00:00"
+ "aktualizacja": "2026-12-20T21:29:14+00:00"
 }
