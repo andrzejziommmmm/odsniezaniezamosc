@@ -6,17 +6,21 @@
  "pl": [],
  "pl_ok": false,
  "eu": {
-  "IS": {
+  "FR": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 8,
    "przyklady": [
-    "South Iceland",
-    "Southeast Iceland"
+    "Alpes-de-Haute-Provence",
+    "Ariège",
+    "Aude",
+    "Haute-Garonne",
+    "Hautes Alpes",
+    "Hautes-Pyrénées"
    ],
    "zjawiska": [
-    "Weather Warning: Snow Storm"
+    "Moderate snow-ice warning"
    ],
-   "do": "2026-12-21T05:00:00+00:00"
+   "do": "2026-12-22T23:00:00+00:00"
   },
   "SI": {
    "stopien": 1,
@@ -27,7 +31,7 @@
    "zjawiska": [
     "Moderate Snow Avalanches Warning"
    ],
-   "do": "2026-12-21T21:59:00+00:00"
+   "do": "2026-12-22T22:59:00+00:00"
   },
   "ES": {
    "stopien": 2,
@@ -60,5 +64,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-21T00:41:08+00:00"
+ "aktualizacja": "2026-12-21T07:09:08+00:00"
 }
