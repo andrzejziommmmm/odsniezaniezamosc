@@ -4,18 +4,31 @@
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
  "pl": [],
- "pl_ok": false,
+ "pl_ok": true,
  "eu": {
+  "AD": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Centre zone",
+    "North zone",
+    "South zone"
+   ],
+   "zjawiska": [
+    "Moderate snow accumulation warning"
+   ],
+   "do": "2026-12-22T23:00:00+00:00"
+  },
   "FR": {
    "stopien": 1,
-   "obszary": 8,
+   "obszary": 13,
    "przyklady": [
+    "Ain",
     "Alpes-de-Haute-Provence",
     "Ariège",
     "Aude",
-    "Haute-Garonne",
-    "Hautes Alpes",
-    "Hautes-Pyrénées"
+    "Drôme",
+    "Haute-Garonne"
    ],
    "zjawiska": [
     "Moderate snow-ice warning"
@@ -35,34 +48,23 @@
   },
   "ES": {
    "stopien": 2,
-   "obszary": 6,
+   "obszary": 14,
    "przyklady": [
     "Albarracín y Jiloca",
-    "Gúdar y Maestrazgo",
-    "Pirineo de Lleida",
-    "Pirineo navarro",
-    "Pirineo oscense",
-    "Valle de Arán"
+    "Cordillera Cantábrica de Burgos",
+    "Cordillera Cantábrica de León",
+    "Cordillera Cantábrica de Palencia",
+    "Cordillera y Picos de Europa",
+    "Gúdar y Maestrazgo"
    ],
    "zjawiska": [
     "Severe snow warning",
     "Moderate snow warning"
    ],
    "do": "2026-12-22T22:59:59+00:00"
-  },
-  "GB": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Central, Tayside & Fife | Grampian | Highlands & Eilean Siar | North East England | North West England | Strathclyde | SW Scotland, Lothian Borders | Yorkshire & Humber"
-   ],
-   "zjawiska": [
-    "Yellow ice warning"
-   ],
-   "do": "2026-12-21T12:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-21T07:09:08+00:00"
+ "aktualizacja": "2026-12-21T17:09:42+00:00"
 }
