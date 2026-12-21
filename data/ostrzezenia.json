@@ -4,8 +4,20 @@
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
  "pl": [],
- "pl_ok": true,
+ "pl_ok": false,
  "eu": {
+  "IS": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "South Iceland",
+    "Southeast Iceland"
+   ],
+   "zjawiska": [
+    "Weather Warning: Snow Storm"
+   ],
+   "do": "2026-12-21T05:00:00+00:00"
+  },
   "SI": {
    "stopien": 1,
    "obszary": 1,
@@ -19,20 +31,20 @@
   },
   "ES": {
    "stopien": 2,
-   "obszary": 10,
+   "obszary": 6,
    "przyklady": [
-    "Cordillera Cantábrica de León",
-    "Cordillera Cantábrica de Palencia",
-    "Cordillera y Picos de Europa",
-    "Ibérica de Burgos",
-    "Ibérica de Soria",
-    "Ibérica riojana"
+    "Albarracín y Jiloca",
+    "Gúdar y Maestrazgo",
+    "Pirineo de Lleida",
+    "Pirineo navarro",
+    "Pirineo oscense",
+    "Valle de Arán"
    ],
    "zjawiska": [
     "Severe snow warning",
     "Moderate snow warning"
    ],
-   "do": "2026-12-21T22:59:59+00:00"
+   "do": "2026-12-22T22:59:59+00:00"
   },
   "GB": {
    "stopien": 1,
@@ -48,5 +60,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-20T21:29:14+00:00"
+ "aktualizacja": "2026-12-21T00:41:08+00:00"
 }
