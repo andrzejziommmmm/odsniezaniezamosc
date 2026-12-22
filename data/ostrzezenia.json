@@ -17,7 +17,7 @@
    "zjawiska": [
     "Moderate snow accumulation warning"
    ],
-   "do": "2026-12-22T23:00:00+00:00"
+   "do": "2026-12-23T02:00:00+00:00"
   },
   "FR": {
    "stopien": 1,
@@ -61,10 +61,10 @@
     "Severe snow warning",
     "Moderate snow warning"
    ],
-   "do": "2026-12-22T22:59:59+00:00"
+   "do": "2026-12-23T01:59:59+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-22T06:34:43+00:00"
+ "aktualizacja": "2026-12-22T14:35:03+00:00"
 }
