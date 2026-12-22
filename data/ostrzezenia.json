@@ -21,14 +21,14 @@
   },
   "FR": {
    "stopien": 1,
-   "obszary": 13,
+   "obszary": 11,
    "przyklady": [
     "Ain",
-    "Alpes-de-Haute-Provence",
     "Ariège",
     "Aude",
     "Drôme",
-    "Haute-Garonne"
+    "Haute-Garonne",
+    "Haute-Savoie"
    ],
    "zjawiska": [
     "Moderate snow-ice warning"
@@ -48,14 +48,14 @@
   },
   "ES": {
    "stopien": 2,
-   "obszary": 14,
+   "obszary": 9,
    "przyklady": [
     "Albarracín y Jiloca",
-    "Cordillera Cantábrica de Burgos",
-    "Cordillera Cantábrica de León",
-    "Cordillera Cantábrica de Palencia",
-    "Cordillera y Picos de Europa",
-    "Gúdar y Maestrazgo"
+    "Gúdar y Maestrazgo",
+    "Ibérica de Burgos",
+    "Ibérica de Soria",
+    "Ibérica riojana",
+    "Pirineo de Lleida"
    ],
    "zjawiska": [
     "Severe snow warning",
@@ -66,5 +66,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-22T14:35:03+00:00"
+ "aktualizacja": "2026-12-22T20:31:52+00:00"
 }
