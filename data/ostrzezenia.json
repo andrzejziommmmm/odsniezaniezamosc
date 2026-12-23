@@ -8,57 +8,52 @@
  "eu": {
   "AD": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 1,
    "przyklady": [
-    "Centre zone",
-    "North zone",
-    "South zone"
+    "North zone"
    ],
    "zjawiska": [
     "Moderate snow accumulation warning"
    ],
    "do": "2026-12-23T02:00:00+00:00"
   },
+  "AT": {
+   "stopien": 1,
+   "obszary": 10,
+   "przyklady": [
+    "Kitzbühel",
+    "Kufstein",
+    "Lienz",
+    "Liezen",
+    "Murau",
+    "Sankt Johann im Pongau"
+   ],
+   "zjawiska": [
+    "Snow-Icewarning"
+   ],
+   "do": "2026-12-25T12:00:00+00:00"
+  },
   "FR": {
    "stopien": 1,
-   "obszary": 11,
+   "obszary": 4,
    "przyklady": [
-    "Ain",
     "Ariège",
-    "Aude",
-    "Drôme",
     "Haute-Garonne",
-    "Haute-Savoie"
+    "Hautes-Pyrénées",
+    "Pyrénées-Atlantiques"
    ],
    "zjawiska": [
     "Moderate snow-ice warning"
    ],
    "do": "2026-12-23T23:00:00+00:00"
   },
-  "SI": {
+  "ES": {
    "stopien": 1,
    "obszary": 1,
    "przyklady": [
-    "Slovenia / North-West"
+    "Ibérica riojana"
    ],
    "zjawiska": [
-    "Moderate Snow Avalanches Warning"
-   ],
-   "do": "2026-12-22T22:59:00+00:00"
-  },
-  "ES": {
-   "stopien": 2,
-   "obszary": 9,
-   "przyklady": [
-    "Albarracín y Jiloca",
-    "Gúdar y Maestrazgo",
-    "Ibérica de Burgos",
-    "Ibérica de Soria",
-    "Ibérica riojana",
-    "Pirineo de Lleida"
-   ],
-   "zjawiska": [
-    "Severe snow warning",
     "Moderate snow warning"
    ],
    "do": "2026-12-23T01:59:59+00:00"
@@ -66,5 +61,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-22T20:31:52+00:00"
+ "aktualizacja": "2026-12-23T00:42:51+00:00"
 }
