@@ -3,8 +3,42 @@
   "pl": "IMGW-PIB, danepubliczne.imgw.pl",
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
- "pl": [],
- "pl_ok": false,
+ "pl": [
+  {
+   "id": "Sk20261223181054586",
+   "zjawisko": "Intensywne opady śniegu",
+   "stopien": 2,
+   "prawd": "80",
+   "od": "2026-12-24T09:00:00+01:00",
+   "do": "2026-12-25T14:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu, okresami o natężeniu umiarkowanym, powodujące na obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 20 cm do 30 cm.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "2402",
+    "2403",
+    "2417",
+    "2461"
+   ]
+  },
+  {
+   "id": "Sk20261223181053990",
+   "zjawisko": "Intensywne opady śniegu",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2026-12-24T13:00:00+01:00",
+   "do": "2026-12-25T14:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu powodujące na obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 15 cm do 20 cm.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "1211",
+    "1215",
+    "1217"
+   ]
+  }
+ ],
+ "pl_ok": true,
  "eu": {
   "AT": {
    "stopien": 1,
@@ -37,9 +71,41 @@
     "snowfall"
    ],
    "do": "2026-12-24T09:00:00+00:00"
+  },
+  "PL": {
+   "stopien": 2,
+   "obszary": 7,
+   "przyklady": [
+    "Małopolskie Province Nowotarski County",
+    "Małopolskie Province Suski County",
+    "Małopolskie Province Tatrzański County",
+    "Śląskie Province Bielski County",
+    "Śląskie Province Bielsko-Biała County",
+    "Śląskie Province Cieszyński County"
+   ],
+   "zjawiska": [
+    "Orange snow-ice warning",
+    "Yellow snow-ice warning"
+   ],
+   "do": "2026-12-25T13:00:00+00:00"
+  },
+  "CH": {
+   "stopien": 1,
+   "obszary": 5,
+   "przyklady": [
+    "Albulatal",
+    "Davos",
+    "Küblis-Klosters",
+    "Schanfigg",
+    "Schiers"
+   ],
+   "zjawiska": [
+    "Snowfall"
+   ],
+   "do": "2026-12-25T11:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-23T14:51:04+00:00"
+ "aktualizacja": "2026-12-23T20:36:07+00:00"
 }
