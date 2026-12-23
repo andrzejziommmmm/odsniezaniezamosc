@@ -6,17 +6,6 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "AD": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "North zone"
-   ],
-   "zjawiska": [
-    "Moderate snow accumulation warning"
-   ],
-   "do": "2026-12-23T02:00:00+00:00"
-  },
   "AT": {
    "stopien": 1,
    "obszary": 10,
@@ -46,20 +35,9 @@
     "Moderate snow-ice warning"
    ],
    "do": "2026-12-23T23:00:00+00:00"
-  },
-  "ES": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Ibérica riojana"
-   ],
-   "zjawiska": [
-    "Moderate snow warning"
-   ],
-   "do": "2026-12-23T01:59:59+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-23T00:42:51+00:00"
+ "aktualizacja": "2026-12-23T07:07:10+00:00"
 }
