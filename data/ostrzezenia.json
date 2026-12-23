@@ -4,40 +4,42 @@
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
  "pl": [],
- "pl_ok": true,
+ "pl_ok": false,
  "eu": {
   "AT": {
    "stopien": 1,
-   "obszary": 10,
+   "obszary": 12,
    "przyklady": [
+    "Imst",
+    "Innsbruck (Land)",
     "Kitzbühel",
-    "Kufstein",
+    "Landeck",
     "Lienz",
-    "Liezen",
-    "Murau",
-    "Sankt Johann im Pongau"
+    "Liezen"
    ],
    "zjawiska": [
     "Snow-Icewarning"
    ],
-   "do": "2026-12-25T12:00:00+00:00"
+   "do": "2026-12-25T23:00:00+00:00"
   },
-  "FR": {
+  "DE": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 5,
    "przyklady": [
-    "Ariège",
-    "Haute-Garonne",
-    "Hautes-Pyrénées",
-    "Pyrénées-Atlantiques"
+    "Kreis Cham",
+    "Kreis Deggendorf",
+    "Kreis Freyung-Grafenau",
+    "Kreis Regen",
+    "Kreis Straubing-Bogen und Stadt Straubing"
    ],
    "zjawiska": [
-    "Moderate snow-ice warning"
+    "snow drifts",
+    "snowfall"
    ],
-   "do": "2026-12-23T23:00:00+00:00"
+   "do": "2026-12-24T09:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-23T07:07:10+00:00"
+ "aktualizacja": "2026-12-23T14:51:04+00:00"
 }
