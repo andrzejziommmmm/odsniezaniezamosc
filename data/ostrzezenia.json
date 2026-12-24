@@ -41,7 +41,7 @@
  "pl_ok": true,
  "eu": {
   "AT": {
-   "stopien": 1,
+   "stopien": 2,
    "obszary": 12,
    "przyklady": [
     "Imst",
@@ -120,5 +120,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-24T00:47:07+00:00"
+ "aktualizacja": "2026-12-24T07:20:16+00:00"
 }
