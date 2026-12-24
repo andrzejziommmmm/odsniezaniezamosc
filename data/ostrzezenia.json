@@ -89,6 +89,19 @@
    ],
    "do": "2026-12-25T13:00:00+00:00"
   },
+  "RS": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Kosovo i Metohija",
+    "Southeastern Serbia",
+    "Southwestern Serbia"
+   ],
+   "zjawiska": [
+    "Snow and Ice yellow"
+   ],
+   "do": "2026-12-25T22:59:59+00:00"
+  },
   "CH": {
    "stopien": 1,
    "obszary": 5,
@@ -107,5 +120,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-23T20:36:07+00:00"
+ "aktualizacja": "2026-12-24T00:47:07+00:00"
 }
