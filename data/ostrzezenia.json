@@ -42,14 +42,14 @@
  "eu": {
   "AT": {
    "stopien": 2,
-   "obszary": 12,
+   "obszary": 13,
    "przyklady": [
     "Imst",
     "Innsbruck (Land)",
     "Kitzbühel",
+    "Kufstein",
     "Landeck",
-    "Lienz",
-    "Liezen"
+    "Lienz"
    ],
    "zjawiska": [
     "Snow-Icewarning"
@@ -58,19 +58,51 @@
   },
   "DE": {
    "stopien": 1,
-   "obszary": 5,
+   "obszary": 4,
    "przyklady": [
-    "Kreis Cham",
-    "Kreis Deggendorf",
-    "Kreis Freyung-Grafenau",
-    "Kreis Regen",
-    "Kreis Straubing-Bogen und Stadt Straubing"
+    "Kreis Berchtesgadener Land",
+    "Kreis Miesbach",
+    "Kreis Traunstein",
+    "Kreis und Stadt Rosenheim"
    ],
    "zjawiska": [
-    "snow drifts",
     "snowfall"
    ],
-   "do": "2026-12-24T09:00:00+00:00"
+   "do": "2026-12-25T11:00:00+00:00"
+  },
+  "IS": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Northwest Iceland"
+   ],
+   "zjawiska": [
+    "Weather Warning: Snow Storm"
+   ],
+   "do": "2026-12-25T15:00:00+00:00"
+  },
+  "IT": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Trentino Alto Adige",
+    "Veneto"
+   ],
+   "zjawiska": [
+    "Yellow Snow-ice Warning"
+   ],
+   "do": "2026-12-24T23:59:00+00:00"
+  },
+  "NO": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Parts of Helgeland"
+   ],
+   "zjawiska": [
+    "Ice"
+   ],
+   "do": "2026-12-25T14:00:00+00:00"
   },
   "PL": {
    "stopien": 2,
@@ -120,5 +152,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-24T07:20:16+00:00"
+ "aktualizacja": "2026-12-24T15:05:04+00:00"
 }
