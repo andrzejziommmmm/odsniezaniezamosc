@@ -72,26 +72,15 @@
   },
   "IS": {
    "stopien": 1,
-   "obszary": 1,
+   "obszary": 2,
    "przyklady": [
+    "Central highlands - Uninhabited part of Iceland",
     "Northwest Iceland"
    ],
    "zjawiska": [
     "Weather Warning: Snow Storm"
    ],
    "do": "2026-12-25T15:00:00+00:00"
-  },
-  "IT": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Trentino Alto Adige",
-    "Veneto"
-   ],
-   "zjawiska": [
-    "Yellow Snow-ice Warning"
-   ],
-   "do": "2026-12-24T23:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -152,5 +141,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-24T20:36:03+00:00"
+ "aktualizacja": "2026-12-25T00:44:06+00:00"
 }
