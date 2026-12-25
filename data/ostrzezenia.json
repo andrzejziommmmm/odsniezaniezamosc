@@ -3,41 +3,7 @@
   "pl": "IMGW-PIB, danepubliczne.imgw.pl",
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
- "pl": [
-  {
-   "id": "Sk20261223181054586",
-   "zjawisko": "Intensywne opady śniegu",
-   "stopien": 2,
-   "prawd": "80",
-   "od": "2026-12-24T09:00:00+01:00",
-   "do": "2026-12-25T14:00:00+01:00",
-   "tresc": "Prognozowane są opady śniegu, okresami o natężeniu umiarkowanym, powodujące na obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 20 cm do 30 cm.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "2402",
-    "2403",
-    "2417",
-    "2461"
-   ]
-  },
-  {
-   "id": "Sk20261223181053990",
-   "zjawisko": "Intensywne opady śniegu",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-24T13:00:00+01:00",
-   "do": "2026-12-25T14:00:00+01:00",
-   "tresc": "Prognozowane są opady śniegu powodujące na obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 15 cm do 20 cm.",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "1211",
-    "1215",
-    "1217"
-   ]
-  }
- ],
+ "pl": [],
  "pl_ok": true,
  "eu": {
   "AT": {
@@ -56,101 +22,22 @@
    ],
    "do": "2026-12-25T23:00:00+00:00"
   },
-  "DE": {
+  "SE": {
    "stopien": 1,
    "obszary": 4,
    "przyklady": [
-    "Kreis Berchtesgadener Land",
-    "Kreis Miesbach",
-    "Kreis Traunstein",
-    "Kreis und Stadt Rosenheim"
-   ],
-   "zjawiska": [
-    "snowfall"
-   ],
-   "do": "2026-12-25T11:00:00+00:00"
-  },
-  "IS": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Central highlands - Uninhabited part of Iceland",
-    "Northwest Iceland"
-   ],
-   "zjawiska": [
-    "Weather Warning: Snow Storm"
-   ],
-   "do": "2026-12-25T14:00:00+00:00"
-  },
-  "NO": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Parts of Helgeland"
-   ],
-   "zjawiska": [
-    "Ice"
-   ],
-   "do": "2026-12-25T14:00:00+00:00"
-  },
-  "PL": {
-   "stopien": 2,
-   "obszary": 7,
-   "przyklady": [
-    "Małopolskie Province Nowotarski County",
-    "Małopolskie Province Suski County",
-    "Małopolskie Province Tatrzański County",
-    "Śląskie Province Bielski County",
-    "Śląskie Province Bielsko-Biała County",
-    "Śląskie Province Cieszyński County"
-   ],
-   "zjawiska": [
-    "Orange snow-ice warning",
-    "Yellow snow-ice warning"
-   ],
-   "do": "2026-12-25T13:00:00+00:00"
-  },
-  "RS": {
-   "stopien": 1,
-   "obszary": 3,
-   "przyklady": [
-    "Kosovo i Metohija",
-    "Southeastern Serbia",
-    "Southwestern Serbia"
-   ],
-   "zjawiska": [
-    "Snow and Ice yellow"
-   ],
-   "do": "2026-12-25T22:59:59+00:00"
-  },
-  "SE": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Large part of the coastal region of central and northern Norrland"
+    "Eastern Västerbotten County and the coastal region of Norrbotten",
+    "Large part of the southern and central Norrland coastal region",
+    "Northern Norrland coastal region",
+    "Southern Norrland"
    ],
    "zjawiska": [
     "Black ice"
    ],
-   "do": "2026-12-25T22:00:00+00:00"
-  },
-  "CH": {
-   "stopien": 1,
-   "obszary": 5,
-   "przyklady": [
-    "Albulatal",
-    "Davos",
-    "Küblis-Klosters",
-    "Schanfigg",
-    "Schiers"
-   ],
-   "zjawiska": [
-    "Snowfall"
-   ],
-   "do": "2026-12-25T11:00:00+00:00"
+   "do": "2026-12-27T13:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-25T07:36:17+00:00"
+ "aktualizacja": "2026-12-25T15:10:35+00:00"
 }
