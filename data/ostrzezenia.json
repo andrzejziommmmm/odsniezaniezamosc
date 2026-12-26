@@ -8,19 +8,22 @@
  "eu": {
   "SE": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 5,
    "przyklady": [
     "Eastern Västerbotten County and the coastal region of Norrbotten",
     "Large parts of southern Norrland",
+    "Northern Norrbotten Mountains",
+    "Southern Norrbotten Mountains",
     "Southern and central Norrland coast"
    ],
    "zjawiska": [
-    "Black ice"
+    "Black ice",
+    "Wind and snow in the alpine region"
    ],
-   "do": "2026-12-27T19:00:00+00:00"
+   "do": "2026-12-28T09:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-26T19:04:36+00:00"
+ "aktualizacja": "2026-12-26T22:45:05+00:00"
 }
