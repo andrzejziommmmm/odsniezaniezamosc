@@ -6,13 +6,25 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
+  "NO": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Parts of mountains in South Norway"
+   ],
+   "zjawiska": [
+    "Blowing snow"
+   ],
+   "do": "2026-12-28T22:59:00+00:00"
+  },
   "SE": {
    "stopien": 1,
-   "obszary": 5,
+   "obszary": 6,
    "przyklady": [
     "Eastern Västerbotten County and the coastal region of Norrbotten",
     "Large parts of southern Norrland",
     "Northern Norrbotten Mountains",
+    "Northernmost Norrbotten Mountains",
     "Southern Norrbotten Mountains",
     "Southern and central Norrland coast"
    ],
@@ -25,5 +37,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-26T22:45:05+00:00"
+ "aktualizacja": "2026-12-27T02:28:25+00:00"
 }
