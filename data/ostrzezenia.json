@@ -69,6 +69,17 @@
    ],
    "do": "2026-12-28T22:59:59+00:00"
   },
+  "HU": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Northern Hungary"
+   ],
+   "zjawiska": [
+    "yellow snow-ice warning"
+   ],
+   "do": "2026-12-28T22:59:59+00:00"
+  },
   "NO": {
    "stopien": 1,
    "obszary": 1,
@@ -98,23 +109,19 @@
   },
   "SE": {
    "stopien": 1,
-   "obszary": 6,
+   "obszary": 3,
    "przyklady": [
-    "Eastern Västerbotten County and the coastal region of Norrbotten",
     "Northern Norrbotten Mountains",
-    "Northern Västerbotten Mountains",
     "Northernmost Norrbotten Mountains",
-    "Southern Norrbotten Mountains",
-    "Southern and central Norrland coast and parts of Dalarna"
+    "Southern Norrbotten Mountains"
    ],
    "zjawiska": [
-    "Black ice",
     "Wind and snow in the alpine region"
    ],
-   "do": "2026-12-28T09:00:00+00:00"
+   "do": "2026-12-28T11:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-27T16:35:06+00:00"
+ "aktualizacja": "2026-12-27T20:58:47+00:00"
 }
