@@ -4,8 +4,22 @@
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
  "pl": [],
- "pl_ok": true,
+ "pl_ok": false,
  "eu": {
+  "CZ": {
+   "stopien": 1,
+   "obszary": 4,
+   "przyklady": [
+    "Královéhradecký kraj (Trutnov, Vrchlabí)",
+    "Liberecký kraj (Jablonec nad Nisou)",
+    "Liberecký kraj (Jilemnice, Tanvald)",
+    "Liberecký kraj (Semily)"
+   ],
+   "zjawiska": [
+    "Moderate Snow Related Impact"
+   ],
+   "do": "2026-12-28T22:59:59+00:00"
+  },
   "NO": {
    "stopien": 1,
    "obszary": 1,
@@ -19,23 +33,23 @@
   },
   "SE": {
    "stopien": 1,
-   "obszary": 6,
+   "obszary": 7,
    "przyklady": [
     "Eastern Västerbotten County and the coastal region of Norrbotten",
     "Large parts of southern Norrland",
     "Northern Norrbotten Mountains",
+    "Northern Västerbotten Mountains",
     "Northernmost Norrbotten Mountains",
-    "Southern Norrbotten Mountains",
-    "Southern and central Norrland coast"
+    "Southern Norrbotten Mountains"
    ],
    "zjawiska": [
-    "Black ice",
-    "Wind and snow in the alpine region"
+    "Wind and snow in the alpine region",
+    "Black ice"
    ],
    "do": "2026-12-28T09:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-27T02:28:25+00:00"
+ "aktualizacja": "2026-12-27T09:22:16+00:00"
 }
