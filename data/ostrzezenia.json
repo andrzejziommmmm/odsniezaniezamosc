@@ -3,66 +3,15 @@
   "pl": "IMGW-PIB, danepubliczne.imgw.pl",
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
- "pl": [
-  {
-   "id": "Sk20261227104628515",
-   "zjawisko": "Oblodzenie",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-27T18:00:00+01:00",
-   "do": "2026-12-28T10:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni po opadach deszczu, deszczu ze śniegiem i mokrego śniegu powodujące jej oblodzenie. Temperatura minimalna około -4°C. Temperatura minimalna przy gruncie około -6°C",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "1205",
-    "1207",
-    "1209",
-    "1210",
-    "1211",
-    "1215",
-    "1217",
-    "1218",
-    "1262",
-    "2402",
-    "2403",
-    "2417",
-    "2461"
-   ]
-  },
-  {
-   "id": "Sk20261227104629235",
-   "zjawisko": "Oblodzenie",
-   "stopien": 1,
-   "prawd": "80",
-   "od": "2026-12-27T20:00:00+01:00",
-   "do": "2026-12-28T10:00:00+01:00",
-   "tresc": "Prognozuje się zamarzanie mokrej nawierzchni po opadach deszczu, deszczu ze śniegiem i mokrego śniegu powodujące jej oblodzenie. Temperatura minimalna około -2°C. Temperatura minimalna przy gruncie około -4°C",
-   "komentarz": "Brak.",
-   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-   "teryt": [
-    "1801",
-    "1802",
-    "1805",
-    "1807",
-    "1813",
-    "1817",
-    "1821",
-    "1861",
-    "1862"
-   ]
-  }
- ],
+ "pl": [],
  "pl_ok": true,
  "eu": {
   "CZ": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 2,
    "przyklady": [
     "Královéhradecký kraj (Trutnov, Vrchlabí)",
-    "Liberecký kraj (Jablonec nad Nisou)",
-    "Liberecký kraj (Jilemnice, Tanvald)",
-    "Liberecký kraj (Semily)"
+    "Liberecký kraj (Jilemnice, Tanvald)"
    ],
    "zjawiska": [
     "Moderate Snow Related Impact"
@@ -79,7 +28,7 @@
    "zjawiska": [
     "yellow snow-ice warning"
    ],
-   "do": "2026-12-28T22:59:59+00:00"
+   "do": "2026-12-29T22:59:59+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -91,37 +40,9 @@
     "Blowing snow"
    ],
    "do": "2026-12-29T15:00:00+00:00"
-  },
-  "PL": {
-   "stopien": 1,
-   "obszary": 22,
-   "przyklady": [
-    "Małopolskie Province Gorlicki County",
-    "Małopolskie Province Limanowski County",
-    "Małopolskie Province Myślenicki County",
-    "Małopolskie Province Nowosądecki County",
-    "Małopolskie Province Nowotarski County",
-    "Małopolskie Province Nowy Sącz County"
-   ],
-   "zjawiska": [
-    "Yellow snow-ice warning"
-   ],
-   "do": "2026-12-28T09:00:00+00:00"
-  },
-  "SE": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Northern Norrbotten Mountains",
-    "Northernmost Norrbotten Mountains"
-   ],
-   "zjawiska": [
-    "Wind and snow in the alpine region"
-   ],
-   "do": "2026-12-28T11:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-28T07:58:28+00:00"
+ "aktualizacja": "2026-12-28T18:54:29+00:00"
 }
