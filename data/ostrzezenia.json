@@ -90,7 +90,7 @@
    "zjawiska": [
     "Blowing snow"
    ],
-   "do": "2026-12-29T18:00:00+00:00"
+   "do": "2026-12-29T15:00:00+00:00"
   },
   "PL": {
    "stopien": 1,
@@ -110,11 +110,10 @@
   },
   "SE": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 2,
    "przyklady": [
     "Northern Norrbotten Mountains",
-    "Northernmost Norrbotten Mountains",
-    "Southern Norrbotten Mountains"
+    "Northernmost Norrbotten Mountains"
    ],
    "zjawiska": [
     "Wind and snow in the alpine region"
@@ -124,5 +123,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-28T00:56:32+00:00"
+ "aktualizacja": "2026-12-28T07:58:28+00:00"
 }
