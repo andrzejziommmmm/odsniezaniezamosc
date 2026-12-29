@@ -20,6 +20,33 @@
    ],
    "do": "2026-12-30T22:00:00+00:00"
   },
+  "NO": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "parts of Akershus, Oslo, Buskerud, Vestfold and Telemark counties"
+   ],
+   "zjawiska": [
+    "Snow"
+   ],
+   "do": "2027-01-01T01:00:00+00:00"
+  },
+  "ES": {
+   "stopien": 1,
+   "obszary": 7,
+   "przyklady": [
+    "Cordillera Cantábrica de León",
+    "Cordillera y Picos de Europa",
+    "Montaña de Lugo",
+    "Pirineo navarro",
+    "Pirineo oscense",
+    "Suroccidental asturiana"
+   ],
+   "zjawiska": [
+    "Moderate snow warning"
+   ],
+   "do": "2026-12-31T22:59:59+00:00"
+  },
   "GB": {
    "stopien": 1,
    "obszary": 1,
@@ -34,5 +61,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-29T17:54:04+00:00"
+ "aktualizacja": "2026-12-29T23:27:21+00:00"
 }
