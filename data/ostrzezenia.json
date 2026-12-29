@@ -6,18 +6,6 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "CZ": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Královéhradecký kraj (Trutnov, Vrchlabí)",
-    "Liberecký kraj (Jilemnice, Tanvald)"
-   ],
-   "zjawiska": [
-    "Moderate Snow Related Impact"
-   ],
-   "do": "2026-12-28T22:59:59+00:00"
-  },
   "HU": {
    "stopien": 1,
    "obszary": 2,
@@ -29,6 +17,17 @@
     "yellow snow-ice warning"
    ],
    "do": "2026-12-29T22:59:59+00:00"
+  },
+  "IS": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Westfjords"
+   ],
+   "zjawiska": [
+    "Weather Warning: Snow Storm"
+   ],
+   "do": "2026-12-30T17:00:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -44,5 +43,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-28T18:54:29+00:00"
+ "aktualizacja": "2026-12-29T02:19:58+00:00"
 }
