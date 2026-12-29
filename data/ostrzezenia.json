@@ -4,12 +4,15 @@
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
  "pl": [],
- "pl_ok": true,
+ "pl_ok": false,
  "eu": {
   "IS": {
    "stopien": 1,
-   "obszary": 1,
+   "obszary": 4,
    "przyklady": [
+    "East Iceland",
+    "Northeast Iceland",
+    "Northwest Iceland",
     "Westfjords"
    ],
    "zjawiska": [
@@ -17,19 +20,19 @@
    ],
    "do": "2026-12-30T22:00:00+00:00"
   },
-  "NO": {
+  "GB": {
    "stopien": 1,
    "obszary": 1,
    "przyklady": [
-    "Parts of mountains in South Norway"
+    "Central, Tayside & Fife | Grampian | Highlands & Eilean Siar | Strathclyde | SW Scotland, Lothian Borders"
    ],
    "zjawiska": [
-    "Blowing snow"
+    "Yellow snow warning"
    ],
-   "do": "2026-12-29T15:00:00+00:00"
+   "do": "2026-12-30T23:59:59+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-29T09:57:58+00:00"
+ "aktualizacja": "2026-12-29T17:54:04+00:00"
 }
