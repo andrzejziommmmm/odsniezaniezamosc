@@ -24,17 +24,26 @@
   },
   "IS": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 1,
    "przyklady": [
-    "East Iceland",
-    "Northeast Iceland",
-    "Northwest Iceland",
-    "Westfjords"
+    "Northwest Iceland"
    ],
    "zjawiska": [
     "Weather Warning: Snow Storm"
    ],
    "do": "2026-12-31T02:00:00+00:00"
+  },
+  "IT": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Piemonte",
+    "Valle d'Aosta"
+   ],
+   "zjawiska": [
+    "Yellow Snow-ice Warning"
+   ],
+   "do": "2027-01-01T22:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -61,7 +70,18 @@
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2026-12-31T22:59:59+00:00"
+   "do": "2027-01-01T10:59:59+00:00"
+  },
+  "SE": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "The coastal strip of Västerbotten County as well as the northeasternmost Västernorrland County and the southeasternmost Norrbotten County."
+   ],
+   "zjawiska": [
+    "Snow"
+   ],
+   "do": "2027-01-01T14:00:00+00:00"
   },
   "CH": {
    "stopien": 2,
@@ -85,15 +105,15 @@
    "obszary": 2,
    "przyklady": [
     "Central, Tayside & Fife | East Midlands | Grampian | Highlands & Eilean Siar | North East England | North West England | Orkney & Shetland | Strathclyde | SW Scotland, Lothian Borders | Yorkshire & Humber",
-    "Central, Tayside & Fife | Grampian | Highlands & Eilean Siar | Strathclyde | SW Scotland, Lothian Borders"
+    "East Midlands | East of England | London & South East England | South West England | Wales | West Midlands"
    ],
    "zjawiska": [
     "Yellow snow warning"
    ],
-   "do": "2026-12-31T12:00:00+00:00"
+   "do": "2027-01-01T15:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-30T19:25:22+00:00"
+ "aktualizacja": "2026-12-31T00:38:27+00:00"
 }
