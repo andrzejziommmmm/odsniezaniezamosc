@@ -6,33 +6,73 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
-  "FR": {
+  "BE": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Liège",
+    "Luxembourg"
+   ],
+   "zjawiska": [
+    "Yellow warning for ice snow"
+   ],
+   "do": "2027-01-02T05:00:00+00:00"
+  },
+  "CZ": {
    "stopien": 1,
    "obszary": 9,
    "przyklady": [
-    "Ain",
-    "Alpes-de-Haute-Provence",
-    "Cantal",
-    "Haute-Savoie",
-    "Hautes Alpes",
-    "Isère"
+    "Jihočeský kraj (Prachatice, Vimperk)",
+    "Karlovarský kraj",
+    "Královéhradecký kraj (Trutnov, Vrchlabí)",
+    "Liberecký kraj (Jilemnice, Tanvald)",
+    "Moravskoslezský kraj (Bruntál, Krnov, Rýmařov)",
+    "Olomoucký kraj (Jeseník, Šumperk)"
    ],
    "zjawiska": [
+    "Moderate Snow Related Impact"
+   ],
+   "do": "2027-01-02T13:59:59+00:00"
+  },
+  "FR": {
+   "stopien": 2,
+   "obszary": 15,
+   "przyklady": [
+    "Ain",
+    "Alpes-Maritimes",
+    "Alpes-de-Haute-Provence",
+    "Ardennes",
+    "Aveyron",
+    "Cantal"
+   ],
+   "zjawiska": [
+    "Severe snow-ice warning",
     "Moderate snow-ice warning"
    ],
    "do": "2027-01-01T23:00:00+00:00"
   },
-  "IT": {
+  "IE": {
    "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Cork, Limerick, Tipperary, Waterford"
+   ],
+   "zjawiska": [
+    "Yellow Snow-Ice"
+   ],
+   "do": "2027-01-01T08:00:00+00:00"
+  },
+  "IT": {
+   "stopien": 2,
    "obszary": 2,
    "przyklady": [
     "Piemonte",
     "Valle d'Aosta"
    ],
    "zjawiska": [
-    "Yellow Snow-ice Warning"
+    "Orange Snow-ice Warning"
    ],
-   "do": "2027-01-01T22:59:00+00:00"
+   "do": "2027-01-02T05:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -43,7 +83,19 @@
    "zjawiska": [
     "Snow"
    ],
-   "do": "2027-01-01T01:00:00+00:00"
+   "do": "2027-01-01T08:00:00+00:00"
+  },
+  "SI": {
+   "stopien": 2,
+   "obszary": 1,
+   "przyklady": [
+    "Slovenia / North-West"
+   ],
+   "zjawiska": [
+    "Severe Snow Avalanches Warning",
+    "Moderate Snow Avalanches Warning"
+   ],
+   "do": "2027-01-02T22:59:00+00:00"
   },
   "ES": {
    "stopien": 1,
@@ -63,14 +115,16 @@
   },
   "SE": {
    "stopien": 1,
-   "obszary": 1,
+   "obszary": 2,
    "przyklady": [
-    "The coastal strip of Västerbotten County as well as the northeasternmost Västernorrland County and the southeasternmost Norrbotten County."
+    "Coastal land of Västerbotten County and southernmost coastal land of Norrbotten County.",
+    "The coastal strip in Gävleborg and southern Västernorrland counties"
    ],
    "zjawiska": [
-    "Snow"
+    "Snow",
+    "Black ice"
    ],
-   "do": "2027-01-01T14:00:00+00:00"
+   "do": "2027-01-01T13:00:00+00:00"
   },
   "CH": {
    "stopien": 2,
@@ -91,18 +145,20 @@
   },
   "GB": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 3,
    "przyklady": [
-    "Central, Tayside & Fife | East Midlands | Grampian | Highlands & Eilean Siar | North East England | North West England | Orkney & Shetland | Strathclyde | SW Scotland, Lothian Borders | Yorkshire & Humber",
-    "East Midlands | East of England | London & South East England | South West England | Wales | West Midlands"
+    "Central, Tayside & Fife | East Midlands | Grampian | Highlands & Eilean Siar | North East England | North West England | Orkney & Shetland | Strathclyde | SW Scotland, Lothian Borders | Wales | West Midlands | Yorkshire & Humber",
+    "East Midlands | East of England | London & South East England | South West England | Wales | West Midlands",
+    "Northern Ireland"
    ],
    "zjawiska": [
-    "Yellow snow warning"
+    "Yellow snow warning",
+    "Yellow ice warning"
    ],
    "do": "2027-01-01T15:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-31T07:53:46+00:00"
+ "aktualizacja": "2026-12-31T16:18:32+00:00"
 }
