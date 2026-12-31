@@ -85,6 +85,22 @@
    ],
    "do": "2027-01-01T08:00:00+00:00"
   },
+  "SK": {
+   "stopien": 1,
+   "obszary": 16,
+   "przyklady": [
+    "Banská Bystrica",
+    "Brezno",
+    "Detva",
+    "Kežmarok",
+    "Liptovský Mikuláš",
+    "Lučenec"
+   ],
+   "zjawiska": [
+    "Moderate snow warning"
+   ],
+   "do": "2027-01-02T05:00:00+00:00"
+  },
   "SI": {
    "stopien": 2,
    "obszary": 1,
@@ -99,32 +115,29 @@
   },
   "ES": {
    "stopien": 1,
-   "obszary": 8,
+   "obszary": 3,
    "przyklady": [
-    "Cordillera Cantábrica de Burgos",
-    "Cordillera Cantábrica de León",
-    "Cordillera y Picos de Europa",
-    "Montaña de Lugo",
     "Pirineo navarro",
-    "Pirineo oscense"
+    "Pirineo oscense",
+    "Valle de Arán"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2027-01-01T10:59:59+00:00"
+   "do": "2027-01-01T16:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
    "obszary": 2,
    "przyklady": [
-    "Coastal land of Västerbotten County and southernmost coastal land of Norrbotten County.",
-    "The coastal strip in Gävleborg and southern Västernorrland counties"
+    "Parts of Svealand as well as Gästrikland and northernmost Östergötland",
+    "The coastal strip in northern Gävleborg and southern Västernorrland counties"
    ],
    "zjawiska": [
     "Snow",
     "Black ice"
    ],
-   "do": "2027-01-01T13:00:00+00:00"
+   "do": "2027-01-01T16:00:00+00:00"
   },
   "CH": {
    "stopien": 2,
@@ -160,5 +173,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-31T16:18:32+00:00"
+ "aktualizacja": "2026-12-31T22:08:29+00:00"
 }
