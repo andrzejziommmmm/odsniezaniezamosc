@@ -6,6 +6,22 @@
  "pl": [],
  "pl_ok": true,
  "eu": {
+  "AT": {
+   "stopien": 1,
+   "obszary": 10,
+   "przyklady": [
+    "Deutschlandsberg",
+    "Klagenfurt (Land)",
+    "Klagenfurt (Stadt)",
+    "Leibnitz",
+    "Sankt Veit an der Glan",
+    "Villach (Stadt)"
+   ],
+   "zjawiska": [
+    "Snow-Icewarning"
+   ],
+   "do": "2027-01-03T02:00:00+00:00"
+  },
   "BE": {
    "stopien": 1,
    "obszary": 2,
@@ -70,9 +86,10 @@
     "Valle d'Aosta"
    ],
    "zjawiska": [
-    "Orange Snow-ice Warning"
+    "Orange Snow-ice Warning",
+    "Yellow Snow-ice Warning"
    ],
-   "do": "2027-01-02T05:59:00+00:00"
+   "do": "2027-01-02T17:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -87,55 +104,57 @@
   },
   "SK": {
    "stopien": 1,
-   "obszary": 16,
+   "obszary": 28,
    "przyklady": [
     "Banská Bystrica",
+    "Bardejov",
     "Brezno",
     "Detva",
-    "Kežmarok",
-    "Liptovský Mikuláš",
-    "Lučenec"
+    "Gelnica",
+    "Humenné"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2027-01-02T05:00:00+00:00"
+   "do": "2027-01-02T10:00:00+00:00"
   },
   "SI": {
    "stopien": 2,
-   "obszary": 1,
+   "obszary": 5,
    "przyklady": [
-    "Slovenia / North-West"
+    "Slovenia / Central",
+    "Slovenia / North-East",
+    "Slovenia / North-West",
+    "Slovenia / South-East",
+    "Slovenia / South-West"
    ],
    "zjawiska": [
     "Severe Snow Avalanches Warning",
-    "Moderate Snow Avalanches Warning"
+    "Moderate Snow Warning"
    ],
-   "do": "2027-01-02T22:59:00+00:00"
+   "do": "2027-01-03T19:59:00+00:00"
   },
   "ES": {
    "stopien": 1,
    "obszary": 3,
    "przyklady": [
-    "Pirineo navarro",
+    "Pirineo de Lleida",
     "Pirineo oscense",
     "Valle de Arán"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2027-01-01T16:59:59+00:00"
+   "do": "2027-01-02T22:59:59+00:00"
   },
   "SE": {
    "stopien": 1,
-   "obszary": 2,
+   "obszary": 1,
    "przyklady": [
-    "Parts of Svealand as well as Gästrikland and northernmost Östergötland",
-    "The coastal strip in northern Gävleborg and southern Västernorrland counties"
+    "Parts of Svealand as well as Gästrikland and northernmost Östergötland"
    ],
    "zjawiska": [
-    "Snow",
-    "Black ice"
+    "Snow"
    ],
    "do": "2027-01-01T16:00:00+00:00"
   },
@@ -173,5 +192,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2026-12-31T22:08:29+00:00"
+ "aktualizacja": "2027-01-01T03:10:15+00:00"
 }
