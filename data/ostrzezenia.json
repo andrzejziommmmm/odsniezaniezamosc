@@ -61,18 +61,34 @@
    "do": "2027-01-03T02:00:00+00:00"
   },
   "BE": {
-   "stopien": 2,
+   "stopien": 1,
    "obszary": 2,
    "przyklady": [
     "Liège",
     "Luxembourg"
    ],
    "zjawiska": [
-    "Orange warning for ice snow",
     "Yellow warning for ice snow",
     "Green warning for ice snow"
    ],
    "do": "2027-01-02T05:00:00+00:00"
+  },
+  "HR": {
+   "stopien": 2,
+   "obszary": 7,
+   "przyklady": [
+    "Grad Zagreb",
+    "Karlovačka",
+    "Krapinsko-zagorska",
+    "Međimurska",
+    "Primorsko-goranska",
+    "Varaždinska"
+   ],
+   "zjawiska": [
+    "Orange snow/ice warning",
+    "Yellow snow/ice warning"
+   ],
+   "do": "2027-01-03T10:59:59+00:00"
   },
   "CZ": {
    "stopien": 2,
@@ -93,14 +109,14 @@
   },
   "FR": {
    "stopien": 2,
-   "obszary": 12,
+   "obszary": 28,
    "przyklady": [
     "Ain",
+    "Aisne",
     "Alpes-Maritimes",
     "Alpes-de-Haute-Provence",
-    "Ardennes",
-    "Cantal",
-    "Drôme"
+    "Ariège",
+    "Cantal"
    ],
    "zjawiska": [
     "Severe snow-ice warning",
@@ -110,14 +126,14 @@
   },
   "DE": {
    "stopien": 2,
-   "obszary": 77,
+   "obszary": 73,
    "przyklady": [
     "Alb-Donau-Kreis und Stadt Ulm",
-    "Donnersbergkreis",
-    "Eifelkreis Bitburg-Prüm",
     "Erzgebirgskreis",
     "Hochsauerlandkreis",
-    "Hochtaunuskreis"
+    "Hochtaunuskreis",
+    "Ilm-Kreis",
+    "Kreis Altenkirchen (Westerwald)"
    ],
    "zjawiska": [
     "heavy snow drifts",
@@ -150,6 +166,17 @@
     "Yellow Snow-ice Warning"
    ],
    "do": "2027-01-02T18:59:00+00:00"
+  },
+  "NL": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Parts of: Limburg"
+   ],
+   "zjawiska": [
+    "Moderate Snow-Ice"
+   ],
+   "do": "2027-01-01T23:00:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -223,17 +250,6 @@
    ],
    "do": "2027-01-02T22:59:59+00:00"
   },
-  "SE": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Parts of Svealand and Gästrikland"
-   ],
-   "zjawiska": [
-    "Snow"
-   ],
-   "do": "2027-01-01T17:00:00+00:00"
-  },
   "CH": {
    "stopien": 2,
    "obszary": 78,
@@ -251,23 +267,35 @@
    ],
    "do": "2027-01-03T23:00:00+00:00"
   },
+  "UA": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Carpathians mountain",
+    "Ivano-Frankivsk oblast, Lviv oblast, Zakarpattia oblast"
+   ],
+   "zjawiska": [
+    "Blizzard warning",
+    "Heavy wet snow warning",
+    "Heavy snow warning"
+   ],
+   "do": "2027-01-03T18:00:00+00:00"
+  },
   "GB": {
    "stopien": 1,
-   "obszary": 4,
+   "obszary": 3,
    "przyklady": [
     "Central, Tayside & Fife | Grampian | Highlands & Eilean Siar | Orkney & Shetland | Strathclyde",
     "East Midlands | East of England | London & South East England | North East England | North West England | South West England | Wales | West Midlands | Yorkshire & Humber",
-    "East Midlands | East of England | London & South East England | South West England | Wales | West Midlands",
     "Northern Ireland"
    ],
    "zjawiska": [
-    "Yellow ice warning",
-    "Yellow snow warning"
+    "Yellow ice warning"
    ],
    "do": "2027-01-02T11:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2027-01-01T11:46:15+00:00"
+ "aktualizacja": "2027-01-01T19:45:17+00:00"
 }
