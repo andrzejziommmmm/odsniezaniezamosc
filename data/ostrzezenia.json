@@ -3,7 +3,45 @@
   "pl": "IMGW-PIB, danepubliczne.imgw.pl",
   "eu": "MeteoAlarm / EUMETNET, meteoalarm.org"
  },
- "pl": [],
+ "pl": [
+  {
+   "id": "Sk20270101050424927",
+   "zjawisko": "Intensywne opady śniegu",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2027-01-01T22:00:00+01:00",
+   "do": "2027-01-02T10:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu powodujące na obszarach położonych powyżej 700 m n.p.m. przyrost pokrywy śnieżnej o 10 cm. Wiatr będzie powodował miejscami zawieje i zamiecie śnieżne.",
+   "komentarz": "Brak.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "0206",
+    "0207",
+    "0208",
+    "0210",
+    "0212",
+    "0221",
+    "0261"
+   ]
+  },
+  {
+   "id": "Sk20270101110321628",
+   "zjawisko": "Intensywne opady śniegu",
+   "stopien": 1,
+   "prawd": "80",
+   "od": "2027-01-02T00:00:00+01:00",
+   "do": "2027-01-02T12:00:00+01:00",
+   "tresc": "Prognozowane są opady śniegu powodujące na obszarach położonych powyżej 800 m n.p.m. przyrost pokrywy śnieżnej do 15 cm. Wiatr będzie powodował miejscami zawieje i zamiecie śnieżne.",
+   "komentarz": "Zmiana dotyczy ważności ostrzeżenia.",
+   "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+   "teryt": [
+    "1217",
+    "1801",
+    "1817",
+    "1821"
+   ]
+  }
+ ],
  "pl_ok": true,
  "eu": {
   "AT": {
@@ -23,19 +61,21 @@
    "do": "2027-01-03T02:00:00+00:00"
   },
   "BE": {
-   "stopien": 1,
+   "stopien": 2,
    "obszary": 2,
    "przyklady": [
     "Liège",
     "Luxembourg"
    ],
    "zjawiska": [
-    "Yellow warning for ice snow"
+    "Orange warning for ice snow",
+    "Yellow warning for ice snow",
+    "Green warning for ice snow"
    ],
    "do": "2027-01-02T05:00:00+00:00"
   },
   "CZ": {
-   "stopien": 1,
+   "stopien": 2,
    "obszary": 9,
    "przyklady": [
     "Jihočeský kraj (Prachatice, Vimperk)",
@@ -46,37 +86,57 @@
     "Olomoucký kraj (Jeseník, Šumperk)"
    ],
    "zjawiska": [
+    "Major Snow Related Impact",
     "Moderate Snow Related Impact"
    ],
    "do": "2027-01-02T13:59:59+00:00"
   },
   "FR": {
    "stopien": 2,
-   "obszary": 15,
+   "obszary": 12,
    "przyklady": [
     "Ain",
     "Alpes-Maritimes",
     "Alpes-de-Haute-Provence",
     "Ardennes",
-    "Aveyron",
-    "Cantal"
+    "Cantal",
+    "Drôme"
    ],
    "zjawiska": [
     "Severe snow-ice warning",
     "Moderate snow-ice warning"
    ],
-   "do": "2027-01-01T23:00:00+00:00"
+   "do": "2027-01-02T23:00:00+00:00"
   },
-  "IE": {
-   "stopien": 1,
-   "obszary": 1,
+  "DE": {
+   "stopien": 2,
+   "obszary": 77,
    "przyklady": [
-    "Cork, Limerick, Tipperary, Waterford"
+    "Alb-Donau-Kreis und Stadt Ulm",
+    "Donnersbergkreis",
+    "Eifelkreis Bitburg-Prüm",
+    "Erzgebirgskreis",
+    "Hochsauerlandkreis",
+    "Hochtaunuskreis"
    ],
    "zjawiska": [
-    "Yellow Snow-Ice"
+    "heavy snow drifts",
+    "heavy snowfall",
+    "snowfall"
    ],
-   "do": "2027-01-01T08:00:00+00:00"
+   "do": "2027-01-02T11:00:00+00:00"
+  },
+  "IS": {
+   "stopien": 1,
+   "obszary": 2,
+   "przyklady": [
+    "Northeast Iceland",
+    "Northwest Iceland"
+   ],
+   "zjawiska": [
+    "Weather Warning: Snow Storm"
+   ],
+   "do": "2027-01-02T12:00:00+00:00"
   },
   "IT": {
    "stopien": 2,
@@ -89,18 +149,34 @@
     "Orange Snow-ice Warning",
     "Yellow Snow-ice Warning"
    ],
-   "do": "2027-01-02T17:59:00+00:00"
+   "do": "2027-01-02T18:59:00+00:00"
   },
   "NO": {
    "stopien": 1,
    "obszary": 1,
    "przyklady": [
-    "parts of Akershus, Oslo, Buskerud, Vestfold, Telemark and Agder counties"
+    "Coastal areas in Finnmark"
    ],
    "zjawiska": [
-    "Snow"
+    "Ice"
    ],
-   "do": "2027-01-01T08:00:00+00:00"
+   "do": "2027-01-02T03:00:00+00:00"
+  },
+  "PL": {
+   "stopien": 1,
+   "obszary": 11,
+   "przyklady": [
+    "Dolnośląskie Province Jelenia Góra County",
+    "Dolnośląskie Province Kamiennogórski County",
+    "Dolnośląskie Province Karkonoski County",
+    "Dolnośląskie Province Kłodzki County",
+    "Dolnośląskie Province Lubański County",
+    "Dolnośląskie Province Lwówecki County"
+   ],
+   "zjawiska": [
+    "Yellow snow-ice warning"
+   ],
+   "do": "2027-01-02T11:00:00+00:00"
   },
   "SK": {
    "stopien": 1,
@@ -132,7 +208,7 @@
     "Severe Snow Avalanches Warning",
     "Moderate Snow Warning"
    ],
-   "do": "2027-01-03T19:59:00+00:00"
+   "do": "2027-01-03T22:59:00+00:00"
   },
   "ES": {
    "stopien": 1,
@@ -151,46 +227,47 @@
    "stopien": 1,
    "obszary": 1,
    "przyklady": [
-    "Parts of Svealand as well as Gästrikland and northernmost Östergötland"
+    "Parts of Svealand and Gästrikland"
    ],
    "zjawiska": [
     "Snow"
    ],
-   "do": "2027-01-01T16:00:00+00:00"
+   "do": "2027-01-01T17:00:00+00:00"
   },
   "CH": {
    "stopien": 2,
-   "obszary": 44,
+   "obszary": 78,
    "przyklady": [
     "Adelboden-Kandersteg",
     "Aigle - Leysin",
     "Aletschgebiet",
-    "Arolla",
-    "Basse-Gruyère",
-    "Bex - Villars"
+    "Alta Valmaggia",
+    "Alto Moesano",
+    "Appenzell"
    ],
    "zjawiska": [
     "Heavy snowfall",
     "Snowfall"
    ],
-   "do": "2027-01-02T23:00:00+00:00"
+   "do": "2027-01-03T23:00:00+00:00"
   },
   "GB": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 4,
    "przyklady": [
-    "Central, Tayside & Fife | East Midlands | Grampian | Highlands & Eilean Siar | North East England | North West England | Orkney & Shetland | Strathclyde | SW Scotland, Lothian Borders | Wales | West Midlands | Yorkshire & Humber",
+    "Central, Tayside & Fife | Grampian | Highlands & Eilean Siar | Orkney & Shetland | Strathclyde",
+    "East Midlands | East of England | London & South East England | North East England | North West England | South West England | Wales | West Midlands | Yorkshire & Humber",
     "East Midlands | East of England | London & South East England | South West England | Wales | West Midlands",
     "Northern Ireland"
    ],
    "zjawiska": [
-    "Yellow snow warning",
-    "Yellow ice warning"
+    "Yellow ice warning",
+    "Yellow snow warning"
    ],
-   "do": "2027-01-01T15:00:00+00:00"
+   "do": "2027-01-02T11:00:00+00:00"
   }
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2027-01-01T03:10:15+00:00"
+ "aktualizacja": "2027-01-01T11:46:15+00:00"
 }
