@@ -60,6 +60,19 @@
    ],
    "do": "2027-01-03T02:00:00+00:00"
   },
+  "BA": {
+   "stopien": 1,
+   "obszary": 3,
+   "przyklady": [
+    "Banja Luka",
+    "Bihac",
+    "Sarajevo"
+   ],
+   "zjawiska": [
+    "Snow-ice Yellow Warning"
+   ],
+   "do": "2027-01-03T22:59:59+00:00"
+  },
   "BE": {
    "stopien": 1,
    "obszary": 2,
@@ -75,20 +88,20 @@
   },
   "HR": {
    "stopien": 2,
-   "obszary": 7,
+   "obszary": 10,
    "przyklady": [
+    "Bjelovarsko-bilogorska",
     "Grad Zagreb",
     "Karlovačka",
     "Krapinsko-zagorska",
-    "Međimurska",
-    "Primorsko-goranska",
-    "Varaždinska"
+    "Ličko-senjska",
+    "Međimurska"
    ],
    "zjawiska": [
     "Orange snow/ice warning",
     "Yellow snow/ice warning"
    ],
-   "do": "2027-01-03T10:59:59+00:00"
+   "do": "2027-01-04T22:59:59+00:00"
   },
   "CZ": {
    "stopien": 2,
@@ -109,14 +122,14 @@
   },
   "FR": {
    "stopien": 2,
-   "obszary": 28,
+   "obszary": 29,
    "przyklady": [
     "Ain",
     "Aisne",
     "Alpes-Maritimes",
     "Alpes-de-Haute-Provence",
-    "Ariège",
-    "Cantal"
+    "Ardennes",
+    "Ariège"
    ],
    "zjawiska": [
     "Severe snow-ice warning",
@@ -126,7 +139,7 @@
   },
   "DE": {
    "stopien": 2,
-   "obszary": 73,
+   "obszary": 61,
    "przyklady": [
     "Alb-Donau-Kreis und Stadt Ulm",
     "Erzgebirgskreis",
@@ -138,9 +151,20 @@
    "zjawiska": [
     "heavy snow drifts",
     "heavy snowfall",
-    "snowfall"
+    "snow drifts"
    ],
    "do": "2027-01-02T11:00:00+00:00"
+  },
+  "HU": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Central Transdanubia"
+   ],
+   "zjawiska": [
+    "yellow snow-ice warning"
+   ],
+   "do": "2027-01-03T22:59:59+00:00"
   },
   "IS": {
    "stopien": 1,
@@ -156,8 +180,10 @@
   },
   "IT": {
    "stopien": 2,
-   "obszary": 2,
+   "obszary": 4,
    "przyklady": [
+    "Emilia e Romagna",
+    "Marche",
     "Piemonte",
     "Valle d'Aosta"
    ],
@@ -165,18 +191,18 @@
     "Orange Snow-ice Warning",
     "Yellow Snow-ice Warning"
    ],
-   "do": "2027-01-02T18:59:00+00:00"
+   "do": "2027-01-03T22:59:00+00:00"
   },
   "NL": {
    "stopien": 1,
    "obszary": 1,
    "przyklady": [
-    "Parts of: Limburg"
+    "Northern Netherlands, eastern Netherlands, southern Netherlands and Utrecht and parts of: South Holland and North Holland"
    ],
    "zjawiska": [
     "Moderate Snow-Ice"
    ],
-   "do": "2027-01-01T23:00:00+00:00"
+   "do": "2027-01-04T11:00:00+00:00"
   },
   "NO": {
    "stopien": 1,
@@ -239,27 +265,30 @@
   },
   "ES": {
    "stopien": 1,
-   "obszary": 3,
+   "obszary": 13,
    "przyklady": [
-    "Pirineo de Lleida",
-    "Pirineo oscense",
-    "Valle de Arán"
+    "Cordillera Cantábrica de Burgos",
+    "Cordillera Cantábrica de León",
+    "Cordillera Cantábrica de Palencia",
+    "Cordillera y Picos de Europa",
+    "Ibérica de Burgos",
+    "Ibérica de Soria"
    ],
    "zjawiska": [
     "Moderate snow warning"
    ],
-   "do": "2027-01-02T22:59:59+00:00"
+   "do": "2027-01-03T20:59:59+00:00"
   },
   "CH": {
    "stopien": 2,
-   "obszary": 78,
+   "obszary": 70,
    "przyklady": [
     "Adelboden-Kandersteg",
     "Aigle - Leysin",
     "Aletschgebiet",
-    "Alta Valmaggia",
-    "Alto Moesano",
-    "Appenzell"
+    "Appenzell",
+    "Arolla",
+    "Basse-Gruyère"
    ],
    "zjawiska": [
     "Heavy snowfall",
@@ -297,5 +326,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2027-01-01T19:45:17+00:00"
+ "aktualizacja": "2027-01-02T01:11:15+00:00"
 }
