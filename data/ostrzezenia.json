@@ -73,19 +73,6 @@
    ],
    "do": "2027-01-03T22:59:59+00:00"
   },
-  "BE": {
-   "stopien": 1,
-   "obszary": 2,
-   "przyklady": [
-    "Liège",
-    "Luxembourg"
-   ],
-   "zjawiska": [
-    "Yellow warning for ice snow",
-    "Green warning for ice snow"
-   ],
-   "do": "2027-01-02T05:00:00+00:00"
-  },
   "HR": {
    "stopien": 2,
    "obszary": 10,
@@ -105,14 +92,14 @@
   },
   "CZ": {
    "stopien": 2,
-   "obszary": 9,
+   "obszary": 7,
    "przyklady": [
     "Jihočeský kraj (Prachatice, Vimperk)",
-    "Karlovarský kraj",
     "Královéhradecký kraj (Trutnov, Vrchlabí)",
     "Liberecký kraj (Jilemnice, Tanvald)",
     "Moravskoslezský kraj (Bruntál, Krnov, Rýmařov)",
-    "Olomoucký kraj (Jeseník, Šumperk)"
+    "Olomoucký kraj (Jeseník, Šumperk)",
+    "Plzeňský kraj (Klatovy, Sušice)"
    ],
    "zjawiska": [
     "Major Snow Related Impact",
@@ -122,7 +109,7 @@
   },
   "FR": {
    "stopien": 2,
-   "obszary": 29,
+   "obszary": 40,
    "przyklady": [
     "Ain",
     "Aisne",
@@ -135,23 +122,23 @@
     "Severe snow-ice warning",
     "Moderate snow-ice warning"
    ],
-   "do": "2027-01-02T23:00:00+00:00"
+   "do": "2027-01-03T23:00:00+00:00"
   },
   "DE": {
    "stopien": 2,
-   "obszary": 61,
+   "obszary": 12,
    "przyklady": [
-    "Alb-Donau-Kreis und Stadt Ulm",
     "Erzgebirgskreis",
-    "Hochsauerlandkreis",
-    "Hochtaunuskreis",
-    "Ilm-Kreis",
-    "Kreis Altenkirchen (Westerwald)"
+    "Kreis Bad Kissingen",
+    "Kreis Fulda",
+    "Kreis Mittelsachsen - Bergland",
+    "Kreis Rhön-Grabfeld",
+    "Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland"
    ],
    "zjawiska": [
     "heavy snow drifts",
-    "heavy snowfall",
-    "snow drifts"
+    "snow drifts",
+    "snowfall"
    ],
    "do": "2027-01-02T11:00:00+00:00"
   },
@@ -193,6 +180,17 @@
    ],
    "do": "2027-01-03T22:59:00+00:00"
   },
+  "ME": {
+   "stopien": 1,
+   "obszary": 1,
+   "przyklady": [
+    "Continental and Mountains"
+   ],
+   "zjawiska": [
+    "Snow or Ice"
+   ],
+   "do": "2027-01-03T22:59:00+00:00"
+  },
   "NL": {
    "stopien": 1,
    "obszary": 1,
@@ -203,17 +201,6 @@
     "Moderate Snow-Ice"
    ],
    "do": "2027-01-04T11:00:00+00:00"
-  },
-  "NO": {
-   "stopien": 1,
-   "obszary": 1,
-   "przyklady": [
-    "Coastal areas in Finnmark"
-   ],
-   "zjawiska": [
-    "Ice"
-   ],
-   "do": "2027-01-02T03:00:00+00:00"
   },
   "PL": {
    "stopien": 1,
@@ -233,14 +220,14 @@
   },
   "SK": {
    "stopien": 1,
-   "obszary": 28,
+   "obszary": 12,
    "przyklady": [
-    "Banská Bystrica",
     "Bardejov",
-    "Brezno",
-    "Detva",
     "Gelnica",
-    "Humenné"
+    "Humenné",
+    "Levoča",
+    "Medzilaborce",
+    "Prešov"
    ],
    "zjawiska": [
     "Moderate snow warning"
@@ -258,6 +245,7 @@
     "Slovenia / South-West"
    ],
    "zjawiska": [
+    "Severe Snow Warning",
     "Severe Snow Avalanches Warning",
     "Moderate Snow Warning"
    ],
@@ -281,7 +269,7 @@
   },
   "CH": {
    "stopien": 2,
-   "obszary": 70,
+   "obszary": 59,
    "przyklady": [
     "Adelboden-Kandersteg",
     "Aigle - Leysin",
@@ -326,5 +314,5 @@
  },
  "eu_ok": true,
  "eu_bledy": [],
- "aktualizacja": "2027-01-02T01:11:15+00:00"
+ "aktualizacja": "2027-01-02T08:25:53+00:00"
 }
